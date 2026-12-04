@@ -1,0 +1,75 @@
+backend:
+  name: github
+  repo: 3DeepLA/3deeplamedia
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "site_content"
+    label: "3DeepLAMedia Content"
+    files:
+      - name: "articles"
+        label: "Articles (The Boot Report)"
+        file: "data/articles.json"
+        fields:
+          - label: "Articles"
+            name: "articles"
+            widget: "list"
+            summary: "{{fields.title}} — {{fields.category}}"
+            fields:
+              - { label: "ID (unique slug)", name: "id", widget: "string" }
+              - { label: "Category", name: "category", widget: "select", options: ["Statewide Rankings", "Game Recaps", "Sleeper Watch", "Program History"] }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Author", name: "author", widget: "string", default: "Kamron & Matthew Poyner" }
+              - { label: "Date", name: "date", widget: "string", placeholder: "Dec 4, 2026" }
+              - { label: "Read Time", name: "readTime", widget: "string", default: "5 min read" }
+              - { label: "Featured Lead", name: "featured", widget: "boolean", default: false }
+              - { label: "Summary", name: "summary", widget: "text" }
+              - { label: "Full Body", name: "body", widget: "text" }
+
+      - name: "games"
+        label: "Games Attended Log"
+        file: "data/games.json"
+        fields:
+          - label: "Games"
+            name: "games"
+            widget: "list"
+            summary: "{{fields.date}} — {{fields.matchup}}"
+            fields:
+              - { label: "ID", name: "id", widget: "string" }
+              - { label: "Date", name: "date", widget: "string", placeholder: "Dec 4, 2026" }
+              - { label: "Round / Stage", name: "round", widget: "select", options: ["Regular Season", "Playoffs", "Prep Classic"] }
+              - { label: "Matchup", name: "matchup", widget: "string" }
+              - { label: "Final Score", name: "score", widget: "string" }
+              - { label: "Stadium & City", name: "stadium", widget: "string" }
+              - { label: "Parish", name: "parish", widget: "string" }
+              - { label: "Crew Notes", name: "notes", widget: "text" }
+
+      - name: "history"
+        label: "Matthew's History Vault"
+        file: "data/history.json"
+        fields:
+          - label: "Historical Records"
+            name: "records"
+            widget: "list"
+            summary: "{{fields.era}} — {{fields.title}}"
+            fields:
+              - { label: "ID", name: "id", widget: "string" }
+              - { label: "Era", name: "era", widget: "select", options: ["1970s–1980s", "1990s–2000s", "2010s–Present"] }
+              - { label: "Type", name: "type", widget: "select", options: ["Season Schedules", "Historic Stadiums", "Classic Matchups"] }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Record / Years", name: "record", widget: "string" }
+              - { label: "Subtitle / Location", name: "meta", widget: "string" }
+              - { label: "Summary", name: "summary", widget: "text" }
+              - label: "Schedule / Milestone Rows"
+                name: "schedule"
+                widget: "list"
+                fields:
+                  - { label: "Date / Era", name: "date", widget: "string" }
+                  - { label: "Opponent / Milestone", name: "opponent", widget: "string" }
+                  - { label: "Location", name: "location", widget: "string" }
+                  - { label: "Result", name: "result", widget: "string" }
+                  - { label: "Score / Detail", name: "score", widget: "string" }
+                  - { label: "Notes", name: "notes", widget: "string" }
