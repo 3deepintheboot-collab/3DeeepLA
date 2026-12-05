@@ -61,6 +61,8 @@
       <div class="flex items-center gap-3.5 shrink-0 font-mono text-[11px]">
         <a href="https://x.com/3deeplamedia" target="_blank" rel="noopener noreferrer" class="text-neutral-300 hover:text-gold-500 transition">X: @3deeplamedia</a>
         <span class="text-neutral-700">|</span>
+        <a href="https://www.nfhsnetwork.com/associations/3deeplamedia" target="_blank" rel="noopener noreferrer" class="text-neutral-300 hover:text-gold-500 transition">NFHS &nearr;</a>
+        <span class="text-neutral-700">|</span>
         <a href="https://www.youtube.com/@3deeplamedia" target="_blank" rel="noopener noreferrer" class="text-gold-500 hover:text-gold-300 font-semibold transition">YouTube &nearr;</a>
       </div>
     </div>
@@ -70,7 +72,7 @@
   <header class="sticky top-0 z-40 bg-pure/95 backdrop-blur-md border-b border-stroke">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between py-3 gap-3">
-        <!-- OPTION 1 MONOGRAM + PRIMARY WORDMARK LOCKUP -->
+        <!-- MONOGRAM + PRIMARY WORDMARK LOCKUP -->
         <button type="button" onclick="switchTab('articles')" class="flex items-center gap-3 text-left group shrink-0">
           <div class="w-12 h-11 sm:w-13 sm:h-12 rounded-xl bg-card border gold-border p-1.5 flex items-center justify-center group-hover:border-gold-500 transition">
             <svg viewBox="0 0 120 96" class="w-full h-full" aria-label="3D Monogram Mark">
@@ -97,23 +99,26 @@
 
         <!-- DESKTOP NAVIGATION TABS -->
         <nav aria-label="Main Sections" class="hidden xl:flex items-center gap-1 bg-card border border-stroke p-1 rounded-2xl">
-          <button type="button" data-tab="articles" onclick="switchTab('articles')" class="nav-tab px-3.5 py-2 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-sm transition">
+          <button type="button" data-tab="articles" onclick="switchTab('articles')" class="nav-tab px-3 py-2 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-sm transition">
             Articles
           </button>
-          <button type="button" data-tab="games" onclick="switchTab('games')" class="nav-tab px-3.5 py-2 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-sm transition">
+          <button type="button" data-tab="games" onclick="switchTab('games')" class="nav-tab px-3 py-2 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-sm transition">
             Games Attended
           </button>
-          <button type="button" data-tab="history" onclick="switchTab('history')" class="nav-tab px-3.5 py-2 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-sm transition">
+          <button type="button" data-tab="history" onclick="switchTab('history')" class="nav-tab px-3 py-2 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-sm transition">
             Matthew's History
           </button>
-          <button type="button" data-tab="podcast" onclick="switchTab('podcast')" class="nav-tab px-3.5 py-2 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-sm transition">
+          <button type="button" data-tab="podcast" onclick="switchTab('podcast')" class="nav-tab px-3 py-2 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-sm transition">
             Podcast
           </button>
-          <button type="button" data-tab="about" onclick="switchTab('about')" class="nav-tab px-3.5 py-2 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-sm transition">
+          <a href="https://www.nfhsnetwork.com/associations/3deeplamedia" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-sm text-neutral-300 hover:text-gold-500 transition">
+            NFHS Network &nearr;
+          </a>
+          <button type="button" data-tab="about" onclick="switchTab('about')" class="nav-tab px-3 py-2 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-sm transition">
             About &amp; Contact
           </button>
-          <button type="button" data-tab="donate" onclick="switchTab('donate')" class="nav-tab px-3.5 py-2 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-sm transition">
-            Donate
+          <button type="button" data-tab="donate" onclick="switchTab('donate')" class="nav-tab px-3 py-2 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-sm transition">
+            Support
           </button>
         </nav>
 
@@ -140,19 +145,21 @@
         <button type="button" data-tab="games" onclick="switchTab('games')" class="nav-tab shrink-0 px-3 py-1.5 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-xs transition">Games Attended</button>
         <button type="button" data-tab="history" onclick="switchTab('history')" class="nav-tab shrink-0 px-3 py-1.5 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-xs transition">Matthew's History</button>
         <button type="button" data-tab="podcast" onclick="switchTab('podcast')" class="nav-tab shrink-0 px-3 py-1.5 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-xs transition">Podcast</button>
+        <a href="https://www.nfhsnetwork.com/associations/3deeplamedia" target="_blank" rel="noopener noreferrer" class="shrink-0 px-3 py-1.5 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-xs text-neutral-300 hover:text-gold-500 transition">NFHS Network &nearr;</a>
         <button type="button" data-tab="about" onclick="switchTab('about')" class="nav-tab shrink-0 px-3 py-1.5 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-xs transition">About &amp; Contact</button>
-        <button type="button" data-tab="donate" onclick="switchTab('donate')" class="nav-tab shrink-0 px-3 py-1.5 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-xs transition">Donate</button>
+        <button type="button" data-tab="donate" onclick="switchTab('donate')" class="nav-tab shrink-0 px-3 py-1.5 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-xs transition">Support</button>
       </div>
     </div>
 
     <!-- Mobile Dropdown Drawer -->
     <div id="mobile-drawer" class="hidden xl:hidden bg-card border-t border-stroke px-4 py-4 space-y-1.5">
       <button type="button" onclick="switchTab('articles'); closeMobileDrawer();" class="w-full text-left px-3.5 py-2.5 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-base text-white hover:bg-elevated hover:text-gold-500">1. Articles &mdash; The Boot Report</button>
-      <button type="button" onclick="switchTab('games'); closeMobileDrawer();" class="w-full text-left px-3.5 py-2.5 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-base text-white hover:bg-elevated hover:text-gold-500">2. Games Attended &mdash; 2026 Game Log</button>
+      <button type="button" onclick="switchTab('games'); closeMobileDrawer();" class="w-full text-left px-3.5 py-2.5 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-base text-white hover:bg-elevated hover:text-gold-500">2. Games Attended &mdash; Game Log</button>
       <button type="button" onclick="switchTab('history'); closeMobileDrawer();" class="w-full text-left px-3.5 py-2.5 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-base text-white hover:bg-elevated hover:text-gold-500">3. Matthew's History &mdash; History Vault</button>
       <button type="button" onclick="switchTab('podcast'); closeMobileDrawer();" class="w-full text-left px-3.5 py-2.5 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-base text-white hover:bg-elevated hover:text-gold-500">4. The 3Deep Podcast</button>
-      <button type="button" onclick="switchTab('about'); closeMobileDrawer();" class="w-full text-left px-3.5 py-2.5 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-base text-white hover:bg-elevated hover:text-gold-500">5. About Us &amp; Contact</button>
-      <button type="button" onclick="switchTab('donate'); closeMobileDrawer();" class="w-full text-left px-3.5 py-2.5 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-base text-gold-500 hover:bg-elevated">6. Donate &amp; Support 3Deep</button>
+      <a href="https://www.nfhsnetwork.com/associations/3deeplamedia" target="_blank" rel="noopener noreferrer" onclick="closeMobileDrawer()" class="block w-full text-left px-3.5 py-2.5 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-base text-white hover:bg-elevated hover:text-gold-500">5. NFHS Network Broadcasts &nearr;</a>
+      <button type="button" onclick="switchTab('about'); closeMobileDrawer();" class="w-full text-left px-3.5 py-2.5 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-base text-white hover:bg-elevated hover:text-gold-500">6. About Us &amp; Contact</button>
+      <button type="button" onclick="switchTab('donate'); closeMobileDrawer();" class="w-full text-left px-3.5 py-2.5 rounded-xl font-display italic font-extrabold uppercase tracking-wider text-base text-gold-500 hover:bg-elevated">7. Support 3DeepLAMedia</button>
       <div class="pt-2 border-t border-stroke flex items-center gap-2">
         <a href="https://www.youtube.com/@3deeplamedia" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2.5 rounded-xl bg-elevated border gold-border text-gold-500 font-display italic font-extrabold uppercase text-sm">YouTube Channel &nearr;</a>
         <a href="#newsletter-section" onclick="closeMobileDrawer()" class="flex-1 text-center py-2.5 rounded-xl bg-gold-500 text-pure font-display italic font-black uppercase text-sm">Newsletter</a>
@@ -160,11 +167,11 @@
     </div>
   </header>
 
-  <!-- MAIN CONTENT CONTAINER (MULTI-TAB VIEWS — STRICTLY READ-ONLY FOR PUBLIC VISITORS) -->
+  <!-- MAIN CONTENT CONTAINER -->
   <main class="min-h-[70vh]">
 
     <!-- =================================================================== -->
-    <!-- TAB 1: ARTICLES ("THE BOOT REPORT")                                 -->
+    <!-- TAB 1: ARTICLES ("THE BOOT REPORT" — POPULATED VIA /admin/)         -->
     <!-- =================================================================== -->
     <section id="view-articles" class="tab-view py-10 sm:py-14">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
@@ -179,16 +186,20 @@
                 </span>
               </div>
               <h1 class="font-display italic font-black text-4xl sm:text-6xl uppercase tracking-tight leading-[0.95]">
-                <span class="text-white">LOUISIANA HIGH SCHOOL FOOTBALL</span> <span class="text-gold-500">STORIES &amp; RANKINGS</span>
+                <span class="text-white">LOUISIANA HIGH SCHOOL SPORTS</span> <span class="text-gold-500">STORIES &amp; RANKINGS</span>
               </h1>
               <p class="text-sm sm:text-base text-neutral-300 leading-relaxed max-w-2xl">
-                Statewide LHSAA power rankings, Friday night game recaps, sleeper watchlists, and historical deep-dives written by the 3DeepLAMedia crew. Looking for game broadcasts and film? Head straight to our YouTube channel.
+                Statewide LHSAA power rankings, game recaps, sleeper watchlists, and historical deep-dives written by the 3DeepLAMedia crew. Looking for live game broadcasts and replays? Watch on YouTube or NFHS Network.
               </p>
             </div>
 
             <div class="flex flex-wrap sm:flex-nowrap lg:flex-col gap-3 shrink-0">
               <a href="https://www.youtube.com/@3deeplamedia" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-gold-500 hover:bg-gold-400 text-pure font-display italic font-black uppercase tracking-wider text-sm transition">
-                <span>Watch Broadcasts on YouTube</span>
+                <span>YouTube Broadcasts</span>
+                <span>&nearr;</span>
+              </a>
+              <a href="https://www.nfhsnetwork.com/associations/3deeplamedia" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-elevated hover:bg-neutral-800 border gold-border text-gold-500 font-display italic font-black uppercase tracking-wider text-sm transition">
+                <span>NFHS Network</span>
                 <span>&nearr;</span>
               </a>
             </div>
@@ -216,7 +227,7 @@
     </section>
 
     <!-- =================================================================== -->
-    <!-- TAB 2: GAMES ATTENDED ("2026 GAME LOG" — MANAGED VIA /admin/)       -->
+    <!-- TAB 2: GAMES ATTENDED (POPULATED VIA /admin/)                       -->
     <!-- =================================================================== -->
     <section id="view-games" class="tab-view hidden py-10 sm:py-14">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
@@ -231,13 +242,16 @@
               <span class="text-white">GAMES ATTENDED</span> <span class="text-gold-500">SCHEDULE LOG</span>
             </h1>
             <p class="text-sm text-neutral-300 mt-2 max-w-2xl">
-              Every Louisiana high school matchup our crew attended in person&mdash;complete with dates, stadiums, final scores, and links to YouTube recaps.
+              Louisiana high school matchups our crew attended and covered in person&mdash;complete with dates, stadiums, final scores, and broadcast links.
             </p>
           </div>
 
           <div class="flex flex-wrap gap-3">
             <a href="https://www.youtube.com/@3deeplamedia" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-gold-500 hover:bg-gold-400 text-pure font-display italic font-black uppercase tracking-wider text-xs sm:text-sm transition">
               YouTube Video Recaps &nearr;
+            </a>
+            <a href="https://www.nfhsnetwork.com/associations/3deeplamedia" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-card hover:bg-elevated border gold-border text-gold-500 font-display italic font-extrabold uppercase tracking-wider text-xs sm:text-sm transition">
+              NFHS Broadcasts &nearr;
             </a>
           </div>
         </div>
@@ -315,16 +329,17 @@
     </section>
 
     <!-- =================================================================== -->
-    <!-- TAB 4: PODCAST ("THE 3DEEP PODCAST")                                -->
+    <!-- TAB 4: PODCAST ("THE 3DEEP PODCAST" — LINKS & HOST INFO ONLY)       -->
     <!-- =================================================================== -->
     <section id="view-podcast" class="tab-view hidden py-10 sm:py-14">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
 
         <div class="bg-card border gold-border rounded-3xl p-6 sm:p-10 gold-glow">
           <div class="grid lg:grid-cols-12 gap-8 items-center">
+            <!-- Circular Badge Artwork -->
             <div class="lg:col-span-4 flex flex-col items-center">
-              <div class="w-56 h-56 sm:w-64 sm:h-64 rounded-3xl bg-pure border gold-border p-5 flex items-center justify-center shadow-2xl">
-                <svg viewBox="0 0 160 160" class="w-full h-full" aria-label="3DEEP LA MEDIA Official Badge Cover">
+              <div class="w-52 h-52 sm:w-60 sm:h-60 rounded-3xl bg-pure border gold-border p-5 flex items-center justify-center shadow-2xl">
+                <svg viewBox="0 0 160 160" class="w-full h-full" aria-label="3DEEP LA MEDIA Podcast Cover">
                   <circle cx="80" cy="80" r="75" fill="#060606" stroke="#C5A059" stroke-width="4"/>
                   <circle cx="80" cy="80" r="67" fill="none" stroke="#C5A059" stroke-width="1.2" stroke-dasharray="102 24"/>
                   <circle cx="80" cy="80" r="49" fill="#101010" stroke="#C5A059" stroke-width="2.2"/>
@@ -350,109 +365,53 @@
                   </g>
                 </svg>
               </div>
-              <div class="mt-3 font-mono text-[11px] uppercase tracking-widest text-gold-500">OFFICIAL AUDIO SHOW</div>
+              <div class="mt-3 font-mono text-[11px] uppercase tracking-widest text-gold-500">HOSTED BY MATTHEW POYNER</div>
             </div>
 
+            <!-- Show Description & Direct Platform Links -->
             <div class="lg:col-span-8 space-y-6">
-              <div>
-                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-elevated border gold-border mb-3">
+              <div class="space-y-3">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-elevated border gold-border">
                   <span class="w-1.5 h-1.5 rounded-full bg-gold-500"></span>
-                  <span class="font-display italic font-extrabold text-xs uppercase tracking-[0.22em] text-gold-500">THE 3DEEP PODCAST &bull; WEEKLY AUDIO</span>
+                  <span class="font-display italic font-extrabold text-xs uppercase tracking-[0.22em] text-gold-500">OFFICIAL AUDIO &amp; VIDEO PODCAST</span>
                 </div>
                 <h1 class="font-display italic font-black text-4xl sm:text-5xl uppercase tracking-tight leading-none text-white">
                   THREE DEEP IN THE BOOT <span class="text-gold-500">PODCAST</span>
                 </h1>
-                <p class="text-sm text-neutral-300 mt-2 leading-relaxed">
-                  Unfiltered Louisiana high school sports talk&mdash;weekly Top 25 debates, coach interviews, recruiting updates, and deep-dive historical retrospectives from our 4 Jesuit alumni hosts.
+                <p class="text-sm sm:text-base text-neutral-200 leading-relaxed">
+                  Hosted by <strong>Matthew Poyner</strong> alongside the 3DeepLAMedia crew, <em>Three Deep in the Boot</em> delivers unfiltered Louisiana high school sports talk&mdash;covering weekly statewide rankings, playoff bracket breakdowns, Friday night game recaps, sleeper watchlists, and deep-dive Louisiana prep history.
+                </p>
+                <p class="text-xs sm:text-sm text-neutral-400 leading-relaxed">
+                  Listen or watch full episodes on your preferred platform below:
                 </p>
               </div>
 
-              <div class="bg-pure border gold-border rounded-2xl p-5 sm:p-6 space-y-4">
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                  <span id="pod-now-ep" class="font-mono text-xs text-gold-500 font-bold uppercase">SEASON 3 &bull; EPISODE 14</span>
-                  <span id="pod-now-date" class="font-mono text-xs text-neutral-400">NOV 2026 &bull; 48 MIN</span>
-                </div>
-
-                <div>
-                  <h2 id="pod-now-title" class="font-display italic font-black text-2xl sm:text-3xl uppercase text-white leading-tight">
-                    LHSAA Playoff Bracket Breakdown, Catholic League Battles &amp; Sleeper Picks
-                  </h2>
-                  <p id="pod-now-guests" class="text-xs text-neutral-400 mt-1">
-                    Hosted by Kamron, Matthew Poyner &amp; the 3DeepLAMedia Crew
-                  </p>
-                </div>
-
-                <div class="space-y-1.5">
-                  <div id="pod-progress-track" class="w-full h-2.5 bg-elevated rounded-full overflow-hidden cursor-pointer border border-stroke relative">
-                    <div id="pod-progress-fill" class="h-full bg-gold-500 w-[18%] transition-all duration-150"></div>
-                  </div>
-                  <div class="flex items-center justify-between font-mono text-[11px] text-neutral-400">
-                    <span id="pod-time-elapsed">08:42</span>
-                    <span id="pod-time-total">48:15</span>
-                  </div>
-                </div>
-
-                <div class="flex flex-wrap items-center justify-between gap-4 pt-1">
-                  <div class="flex items-center gap-2.5">
-                    <button type="button" onclick="skipPodcast(-15)" class="px-3 py-2 rounded-xl bg-card hover:bg-elevated border border-stroke font-mono text-xs text-neutral-200 transition">
-                      -15s
-                    </button>
-
-                    <button type="button" id="pod-play-btn" onclick="togglePodcastPlay()" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gold-500 hover:bg-gold-400 text-pure font-display italic font-black uppercase tracking-wider text-sm transition">
-                      <span id="pod-play-icon">&#9654;</span>
-                      <span id="pod-play-label">Play Episode</span>
-                    </button>
-
-                    <button type="button" onclick="skipPodcast(30)" class="px-3 py-2 rounded-xl bg-card hover:bg-elevated border border-stroke font-mono text-xs text-neutral-200 transition">
-                      +30s
-                    </button>
-                  </div>
-
-                  <div class="flex items-center gap-3">
-                    <button type="button" id="pod-speed-btn" onclick="cyclePodcastSpeed()" class="px-3 py-2 rounded-xl bg-card hover:bg-elevated border border-stroke font-mono text-xs text-gold-500 font-bold transition">
-                      1.0x
-                    </button>
-                    <div class="flex items-center gap-2">
-                      <span class="font-mono text-[11px] text-neutral-400">VOL</span>
-                      <input id="pod-volume" type="range" min="0" max="100" value="80" class="w-20 accent-[#C5A059] cursor-pointer" />
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="flex flex-wrap items-center gap-2.5">
-                <a href="https://www.youtube.com/@3deeplamedia" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-elevated hover:bg-neutral-800 border gold-border text-gold-500 font-display italic font-extrabold uppercase text-xs tracking-wider transition">
-                  YouTube Podcasts &nearr;
+              <!-- Platform Links Grid -->
+              <div class="grid sm:grid-cols-3 gap-3.5">
+                <a href="https://open.spotify.com/search/Three%20Deep%20in%20the%20Boot" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-pure hover:bg-elevated border gold-border hover:border-gold-500 flex flex-col justify-between gap-2 transition">
+                  <div class="font-display italic font-black text-xl uppercase text-white">Spotify</div>
+                  <div class="font-mono text-xs text-gold-500">Open Show &nearr;</div>
                 </a>
-                <a href="https://open.spotify.com" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-elevated hover:bg-neutral-800 border border-stroke text-white hover:border-gold-500 font-display italic font-extrabold uppercase text-xs tracking-wider transition">
-                  Spotify &nearr;
+
+                <a href="https://music.youtube.com/podcast/ChpTwetU-E4" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-pure hover:bg-elevated border gold-border hover:border-gold-500 flex flex-col justify-between gap-2 transition">
+                  <div class="font-display italic font-black text-xl uppercase text-white">YouTube</div>
+                  <div class="font-mono text-xs text-gold-500">Watch &amp; Listen &nearr;</div>
                 </a>
-                <a href="https://podcasts.apple.com" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-elevated hover:bg-neutral-800 border border-stroke text-white hover:border-gold-500 font-display italic font-extrabold uppercase text-xs tracking-wider transition">
-                  Apple Podcasts &nearr;
+
+                <a href="https://podcasts.apple.com/us/search?term=Three%20Deep%20in%20the%20Boot" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-pure hover:bg-elevated border gold-border hover:border-gold-500 flex flex-col justify-between gap-2 transition">
+                  <div class="font-display italic font-black text-xl uppercase text-white">Apple Podcasts</div>
+                  <div class="font-mono text-xs text-gold-500">Open Show &nearr;</div>
                 </a>
-                <button type="button" onclick="copyText('https://3deeplamedia.netlify.app/podcast-rss.xml', 'Copied Podcast RSS Feed URL!')" class="px-4 py-2 rounded-xl bg-elevated hover:bg-neutral-800 border border-stroke text-neutral-300 hover:border-gold-500 font-display italic font-extrabold uppercase text-xs tracking-wider transition">
-                  Copy RSS Feed
-                </button>
               </div>
             </div>
           </div>
         </div>
 
-        <div class="space-y-4">
-          <div class="flex items-center justify-between">
-            <h2 class="font-display italic font-black text-3xl uppercase text-white">
-              EPISODE <span class="text-gold-500">ARCHIVE</span>
-            </h2>
-            <span class="font-mono text-xs text-neutral-400">CLICK ANY EPISODE TO LOAD IN DECK</span>
-          </div>
-
-          <div id="podcast-episodes-list" class="space-y-4"></div>
-        </div>
       </div>
     </section>
 
     <!-- =================================================================== -->
-    <!-- TAB 5: ABOUT US & CONTACT (UPDATED "WHO WE ARE" & "OUR ROOTS")      -->
+    <!-- TAB 5: ABOUT US & CONTACT ("WHO WE ARE" & "OUR ROOTS")              -->
     <!-- =================================================================== -->
     <section id="view-about" class="tab-view hidden py-10 sm:py-14">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
@@ -504,7 +463,7 @@
               <div class="grid grid-cols-2 gap-4">
                 <div class="bg-card border border-stroke rounded-xl p-3.5">
                   <div class="font-display italic font-black text-3xl text-white">4</div>
-                  <div class="text-xs text-neutral-400 mt-0.5">Jesuit Alumni Founders</div>
+                  <div class="text-xs text-neutral-400 mt-0.5">Co-Founders</div>
                 </div>
                 <div class="bg-card border border-stroke rounded-xl p-3.5">
                   <div class="font-display italic font-black text-3xl text-gold-500">64</div>
@@ -526,57 +485,6 @@
           </div>
         </div>
 
-        <!-- The 4 Jesuit Alumni Co-Founders -->
-        <div class="space-y-5">
-          <div>
-            <div class="flex items-center gap-2 mb-1">
-              <span class="h-[2px] w-6 bg-gold-500"></span>
-              <span class="font-display italic font-extrabold text-xs uppercase tracking-[0.25em] text-gold-500">THE CREW</span>
-            </div>
-            <h2 class="font-display italic font-black text-3xl sm:text-4xl uppercase text-white">
-              4 JESUIT ALUMNI <span class="text-gold-500">CO-FOUNDERS</span>
-            </h2>
-          </div>
-
-          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            <div class="bg-card border border-stroke hover:border-gold-500 rounded-2xl p-5 space-y-2.5 transition">
-              <span class="inline-block px-2.5 py-0.5 rounded bg-elevated border gold-border font-mono text-[10px] text-gold-500 uppercase">CO-FOUNDER &bull; EDITORIAL</span>
-              <h3 class="font-display italic font-black text-2xl uppercase text-white">Kamron</h3>
-              <p class="text-xs text-neutral-400 font-mono">Jesuit High School Alumnus</p>
-              <p class="text-xs text-neutral-300 leading-relaxed">
-                Leads statewide Top 25 rankings, weekly editorial features, podcast hosting, and digital media strategy across X and YouTube.
-              </p>
-            </div>
-
-            <div class="bg-card border border-stroke hover:border-gold-500 rounded-2xl p-5 space-y-2.5 transition">
-              <span class="inline-block px-2.5 py-0.5 rounded bg-elevated border gold-border font-mono text-[10px] text-gold-500 uppercase">CO-FOUNDER &bull; HISTORIAN</span>
-              <h3 class="font-display italic font-black text-2xl uppercase text-white">Matthew Poyner</h3>
-              <p class="text-xs text-neutral-400 font-mono">Jesuit High School Alumnus</p>
-              <p class="text-xs text-neutral-300 leading-relaxed">
-                Chief archivist behind Matthew's History Vault&mdash;curating decades of LHSAA schedules, vanished venues, and Catholic League history.
-              </p>
-            </div>
-
-            <div class="bg-card border border-stroke hover:border-gold-500 rounded-2xl p-5 space-y-2.5 transition">
-              <span class="inline-block px-2.5 py-0.5 rounded bg-elevated border gold-border font-mono text-[10px] text-gold-500 uppercase">CO-FOUNDER &bull; BROADCAST</span>
-              <h3 class="font-display italic font-black text-2xl uppercase text-white">Co-Founder III</h3>
-              <p class="text-xs text-neutral-400 font-mono">Jesuit High School Alumnus</p>
-              <p class="text-xs text-neutral-300 leading-relaxed">
-                Directs YouTube broadcast production, play-by-play commentary, and postgame video packages from stadiums across the state.
-              </p>
-            </div>
-
-            <div class="bg-card border border-stroke hover:border-gold-500 rounded-2xl p-5 space-y-2.5 transition">
-              <span class="inline-block px-2.5 py-0.5 rounded bg-elevated border gold-border font-mono text-[10px] text-gold-500 uppercase">CO-FOUNDER &bull; SIDELINE</span>
-              <h3 class="font-display italic font-black text-2xl uppercase text-white">Co-Founder IV</h3>
-              <p class="text-xs text-neutral-400 font-mono">Jesuit High School Alumnus</p>
-              <p class="text-xs text-neutral-300 leading-relaxed">
-                Coordinates on-site game attendance logistics, coach outreach, recruiting spotlights, and community sponsorships.
-              </p>
-            </div>
-          </div>
-        </div>
-
         <!-- All Socials + Live X Feed + Netlify Contact Form -->
         <div class="grid lg:grid-cols-12 gap-8 items-start">
           <div class="lg:col-span-6 space-y-6">
@@ -592,6 +500,13 @@
                   </div>
                   <span class="text-gold-500 font-bold">&nearr;</span>
                 </a>
+                <a href="https://www.nfhsnetwork.com/associations/3deeplamedia" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-2xl bg-pure hover:bg-elevated border border-stroke hover:border-gold-500 flex items-center justify-between transition">
+                  <div>
+                    <div class="font-display italic font-black text-lg uppercase text-white">NFHS Network</div>
+                    <div class="font-mono text-[11px] text-gold-500">3DeepLAMedia</div>
+                  </div>
+                  <span class="text-gold-500 font-bold">&nearr;</span>
+                </a>
                 <a href="https://x.com/3deeplamedia" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-2xl bg-pure hover:bg-elevated border border-stroke hover:border-gold-500 flex items-center justify-between transition">
                   <div>
                     <div class="font-display italic font-black text-lg uppercase text-white">X / Twitter</div>
@@ -602,13 +517,6 @@
                 <a href="https://www.instagram.com/3deeplamedia" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-2xl bg-pure hover:bg-elevated border border-stroke hover:border-gold-500 flex items-center justify-between transition">
                   <div>
                     <div class="font-display italic font-black text-lg uppercase text-white">Instagram</div>
-                    <div class="font-mono text-[11px] text-gold-500">@3deeplamedia</div>
-                  </div>
-                  <span class="text-gold-500 font-bold">&nearr;</span>
-                </a>
-                <a href="https://www.tiktok.com/@3deeplamedia" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-2xl bg-pure hover:bg-elevated border border-stroke hover:border-gold-500 flex items-center justify-between transition">
-                  <div>
-                    <div class="font-display italic font-black text-lg uppercase text-white">TikTok</div>
                     <div class="font-mono text-[11px] text-gold-500">@3deeplamedia</div>
                   </div>
                   <span class="text-gold-500 font-bold">&nearr;</span>
@@ -661,7 +569,7 @@
               <div class="grid sm:grid-cols-2 gap-4">
                 <div>
                   <label for="contact-org" class="block text-xs font-bold uppercase tracking-wider text-neutral-300 mb-1.5">School / Organization</label>
-                  <input id="contact-org" name="school_or_organization" type="text" placeholder="e.g. Jesuit High / Local Sponsor" class="w-full bg-pure border border-stroke focus:border-gold-500 focus:outline-none rounded-xl px-4 py-3 text-sm text-white placeholder-neutral-500" />
+                  <input id="contact-org" name="school_or_organization" type="text" placeholder="e.g. High School / Local Sponsor" class="w-full bg-pure border border-stroke focus:border-gold-500 focus:outline-none rounded-xl px-4 py-3 text-sm text-white placeholder-neutral-500" />
                 </div>
                 <div>
                   <label for="contact-type" class="block text-xs font-bold uppercase tracking-wider text-neutral-300 mb-1.5">Inquiry Type *</label>
@@ -691,10 +599,10 @@
     </section>
 
     <!-- =================================================================== -->
-    <!-- TAB 6: DONATE ("SUPPORT 3DEEPLAMEDIA")                              -->
+    <!-- TAB 6: SUPPORT ("SUPPORT 3DEEPLAMEDIA" — VENMO ONLY)                -->
     <!-- =================================================================== -->
     <section id="view-donate" class="tab-view hidden py-10 sm:py-14">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
 
         <div class="bg-card border gold-border rounded-3xl p-6 sm:p-10 gold-glow">
           <div class="text-center max-w-2xl mx-auto space-y-3 mb-8">
@@ -706,22 +614,12 @@
               <span class="text-white">SUPPORT</span> <span class="text-gold-500">3DEEPLA MEDIA</span>
             </h1>
             <p class="text-sm sm:text-base text-neutral-300 leading-relaxed">
-              Every article, historical archive, and Friday night stadium trip is independently funded. Your contribution directly covers highway gas across Louisiana parishes, sideline audio/camera gear, and preserving LHSAA history.
+              Every broadcast, article, and stadium trip across Louisiana is independently funded. Your contribution via Venmo directly covers travel gas, sideline audio/camera gear, and preserving LHSAA history.
             </p>
           </div>
 
           <div class="bg-pure border border-stroke rounded-2xl p-6 sm:p-8 space-y-6">
-            <div class="flex justify-center">
-              <div class="inline-flex p-1 rounded-xl bg-card border border-stroke">
-                <button type="button" id="don-freq-once" onclick="setDonationFrequency('One-Time Gift')" class="px-5 py-2 rounded-lg bg-gold-500 text-pure font-display italic font-black uppercase text-xs sm:text-sm tracking-wider transition">
-                  One-Time Gift
-                </button>
-                <button type="button" id="don-freq-monthly" onclick="setDonationFrequency('Monthly Booster')" class="px-5 py-2 rounded-lg text-neutral-300 hover:text-white font-display italic font-extrabold uppercase text-xs sm:text-sm tracking-wider transition">
-                  Monthly Booster
-                </button>
-              </div>
-            </div>
-
+            <!-- Preset Amount Buttons -->
             <div class="grid grid-cols-2 sm:grid-cols-5 gap-3">
               <button type="button" data-amt="10" onclick="selectDonationAmount(10)" class="don-amt-btn py-3.5 rounded-xl bg-card border border-stroke hover:border-gold-500 font-display italic font-black text-2xl text-white transition">$10</button>
               <button type="button" data-amt="25" onclick="selectDonationAmount(25)" class="don-amt-btn py-3.5 rounded-xl bg-gold-500 border border-gold-500 font-display italic font-black text-2xl text-pure transition">$25</button>
@@ -732,34 +630,22 @@
               </div>
             </div>
 
+            <!-- Transparent Impact Breakdown -->
             <div id="don-impact-banner" class="bg-card border gold-border rounded-xl p-4 text-center text-xs sm:text-sm text-gold-300 font-medium">
               $25 covers a full tank of Friday night gas to cover an out-of-parish LHSAA matchup.
             </div>
 
-            <div>
-              <label for="don-note" class="block text-xs font-bold uppercase tracking-wider text-neutral-400 mb-1.5">Optional Note or High School Shoutout</label>
-              <input id="don-note" type="text" placeholder="e.g. Go Blue Jays! / Keep up the historical archives!" class="w-full bg-card border border-stroke focus:border-gold-500 focus:outline-none rounded-xl px-4 py-3 text-sm text-white placeholder-neutral-500" />
+            <!-- Venmo Action Box -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
+              <a href="https://venmo.com/3deeplamedia" target="_blank" rel="noopener noreferrer" onclick="triggerVenmoConfirmation()" class="w-full sm:w-auto text-center py-4 px-8 rounded-xl bg-gold-500 hover:bg-gold-400 text-pure font-display italic font-black uppercase tracking-wider text-base transition">
+                Support via Venmo (@3deeplamedia) &nearr;
+              </a>
+              <button type="button" onclick="copyText('@3deeplamedia', 'Copied Venmo handle @3deeplamedia!')" class="w-full sm:w-auto py-4 px-6 rounded-xl bg-card hover:bg-elevated border gold-border text-white font-display italic font-extrabold uppercase tracking-wider text-sm transition">
+                Copy Handle: @3deeplamedia
+              </button>
             </div>
 
-            <div class="space-y-3">
-              <div class="text-xs font-bold uppercase tracking-wider text-neutral-400 text-center">Choose Contribution Method:</div>
-              <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
-                <button type="button" onclick="triggerDonation('Card / Stripe Link')" class="py-3.5 px-4 rounded-xl bg-gold-500 hover:bg-gold-400 text-pure font-display italic font-black uppercase tracking-wider text-sm transition">
-                  Card / Stripe
-                </button>
-                <button type="button" onclick="triggerDonation('Venmo (@3deeplamedia)')" class="py-3.5 px-4 rounded-xl bg-card hover:bg-elevated border gold-border text-white font-display italic font-extrabold uppercase tracking-wider text-sm transition">
-                  Venmo @3deeplamedia
-                </button>
-                <button type="button" onclick="triggerDonation('Cash App ($3deeplamedia)')" class="py-3.5 px-4 rounded-xl bg-card hover:bg-elevated border gold-border text-white font-display italic font-extrabold uppercase tracking-wider text-sm transition">
-                  Cash App $3deeplamedia
-                </button>
-                <button type="button" onclick="triggerDonation('PayPal (@3deeplamedia)')" class="py-3.5 px-4 rounded-xl bg-card hover:bg-elevated border gold-border text-white font-display italic font-extrabold uppercase tracking-wider text-sm transition">
-                  PayPal
-                </button>
-              </div>
-            </div>
-
-            <div id="donation-confirmation" class="hidden p-4 rounded-2xl bg-elevated border gold-border text-sm text-gold-300 space-y-2">
+            <div id="donation-confirmation" class="hidden p-4 rounded-2xl bg-elevated border gold-border text-sm text-gold-300 space-y-1 text-center">
               <div class="font-display italic font-black uppercase text-lg text-gold-500" id="don-conf-title">Thank You for Backing 3DeepLAMedia!</div>
               <p id="don-conf-text"></p>
             </div>
@@ -771,7 +657,7 @@
   </main>
 
   <!-- =================================================================== -->
-  <!-- PERSISTENT NEWSLETTER SECTION (NETLIFY FORM READY)                  -->
+  <!-- PERSISTENT NEWSLETTER SECTION (NETLIFY FORM)                        -->
   <!-- =================================================================== -->
   <section id="newsletter-section" class="border-t border-stroke bg-card py-14 sm:py-16">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -801,7 +687,7 @@
 
               <div>
                 <label for="nl-team-input" class="block text-xs font-bold uppercase tracking-wider text-neutral-400 mb-1">Favorite School or Parish (Optional)</label>
-                <input id="nl-team-input" name="favorite_team_or_parish" type="text" placeholder="e.g. Jesuit / Orleans Parish / Ruston" class="w-full bg-card border border-stroke focus:border-gold-500 focus:outline-none rounded-xl px-4 py-3 text-sm text-white placeholder-neutral-500" />
+                <input id="nl-team-input" name="favorite_team_or_parish" type="text" placeholder="e.g. Orleans Parish / Ruston" class="w-full bg-card border border-stroke focus:border-gold-500 focus:outline-none rounded-xl px-4 py-3 text-sm text-white placeholder-neutral-500" />
               </div>
 
               <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-gold-500 hover:bg-gold-400 text-pure font-display italic font-black uppercase tracking-wider text-base transition">
@@ -817,7 +703,7 @@
   </section>
 
   <!-- =================================================================== -->
-  <!-- FOOTER WITH OPTION 2 CIRCULAR BADGE MARK & CREW ADMIN LOGIN LINK    -->
+  <!-- FOOTER                                                              -->
   <!-- =================================================================== -->
   <footer class="bg-pure border-t border-stroke py-12">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -855,7 +741,7 @@
               <span class="text-white">3DEEP</span><span class="text-gold-500">LA</span> <span class="text-white">MEDIA</span>
             </div>
             <div class="text-xs font-display italic font-bold tracking-[0.22em] text-gold-500 uppercase mt-1">
-              THREE DEEP IN THE BOOT &bull; FOUNDED BY 4 JESUIT ALUMNI
+              THREE DEEP IN THE BOOT &bull; LOUISIANA HIGH SCHOOL SPORTS MEDIA
             </div>
           </div>
         </div>
@@ -869,15 +755,18 @@
           <span class="text-neutral-700">&bull;</span>
           <button type="button" onclick="switchTab('podcast')" class="text-neutral-300 hover:text-gold-500 transition">Podcast</button>
           <span class="text-neutral-700">&bull;</span>
+          <a href="https://www.nfhsnetwork.com/associations/3deeplamedia" target="_blank" rel="noopener noreferrer" class="text-neutral-300 hover:text-gold-500 transition">NFHS Network &nearr;</a>
+          <span class="text-neutral-700">&bull;</span>
           <button type="button" onclick="switchTab('about')" class="text-neutral-300 hover:text-gold-500 transition">About &amp; Contact</button>
           <span class="text-neutral-700">&bull;</span>
-          <button type="button" onclick="switchTab('donate')" class="text-gold-500 hover:text-gold-300 transition">Donate</button>
+          <button type="button" onclick="switchTab('donate')" class="text-gold-500 hover:text-gold-300 transition">Support</button>
           <span class="text-neutral-700">&bull;</span>
           <a href="/admin/" class="text-neutral-400 hover:text-gold-500 transition">Crew Login</a>
         </div>
 
         <div class="flex flex-wrap gap-2 text-xs font-display italic font-extrabold uppercase">
           <a href="https://www.youtube.com/@3deeplamedia" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-card hover:bg-gold-500 hover:text-pure border border-stroke text-white transition">YouTube</a>
+          <a href="https://www.nfhsnetwork.com/associations/3deeplamedia" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-card hover:bg-gold-500 hover:text-pure border border-stroke text-white transition">NFHS</a>
           <a href="https://x.com/3deeplamedia" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-card hover:bg-gold-500 hover:text-pure border border-stroke text-white transition">X</a>
           <a href="https://www.instagram.com/3deeplamedia" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-card hover:bg-gold-500 hover:text-pure border border-stroke text-white transition">Instagram</a>
           <a href="https://www.tiktok.com/@3deeplamedia" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-card hover:bg-gold-500 hover:text-pure border border-stroke text-white transition">TikTok</a>
@@ -886,18 +775,16 @@
 
       <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
         <div>&copy; <span id="footer-year">2026</span> 3DEEPLA MEDIA &mdash; Three Deep in the Boot. All Rights Reserved.</div>
-        <div class="font-display italic uppercase tracking-wider text-neutral-400">BOLD. STRONG. MODERN. BUILT FOR LOUISIANA. BUILT FOR FOOTBALL.</div>
+        <div class="font-display italic uppercase tracking-wider text-neutral-400">BOLD. STRONG. MODERN. BUILT FOR LOUISIANA. BUILT FOR SPORTS.</div>
       </div>
     </div>
   </footer>
 
-  <!-- =================================================================== -->
-  <!-- FULL ARTICLE READER MODAL (READ-ONLY)                               -->
-  <!-- =================================================================== -->
+  <!-- FULL ARTICLE READER MODAL -->
   <div id="article-reader-modal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-card border gold-border rounded-3xl max-w-3xl w-full p-6 sm:p-8 shadow-2xl max-h-[90vh] overflow-y-auto">
       <div class="flex items-center justify-between pb-4 mb-5 border-b border-stroke">
-        <span id="reader-category" class="px-3 py-1 rounded-lg bg-elevated border gold-border text-gold-500 font-display italic font-extrabold uppercase text-xs">RANKINGS</span>
+        <span id="reader-category" class="px-3 py-1 rounded-lg bg-elevated border gold-border text-gold-500 font-display italic font-extrabold uppercase text-xs">ARTICLE</span>
         <button type="button" onclick="closeModal('article-reader-modal')" class="p-2 rounded-xl bg-elevated text-neutral-300 hover:text-white">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
         </button>
@@ -917,106 +804,9 @@
   <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
   <script>
-    const defaultArticles = [
-      {
-        id: 'art-top25-2026',
-        category: 'Statewide Rankings',
-        title: '3DEEPLA Media Statewide Top 25: Edna Karr, Ruston & Catholic-BR Headline Championship Chase',
-        author: 'Kamron & Matthew Poyner',
-        date: 'Nov 24, 2026',
-        readTime: '6 min read',
-        featured: true,
-        summary: 'Our complete statewide LHSAA Top 25 power rankings across all classes—breaking down undefeated heavyweights, Catholic League risers, and North Louisiana contenders.',
-        body: `Across all 64 parishes, Louisiana high school football has separated its true championship contenders from the pack.\n\n1. Edna Karr Cougars — Unmatched line-of-scrimmage physicality paired with explosive skill talent on both sides of the football.\n2. Ruston Bearcats — North Louisiana’s standard-bearer continues to punish defenses with relentless downhill rushing and disciplined secondary coverage.\n3. Catholic High Bears (Baton Rouge) — Balanced offensive execution and elite special teams keep the Bears primed for the Caesars Superdome.\n4. St. Thomas More Cougars — Precision tempo and vertical passing precision make STM a nightmare matchup in Lafayette.\n5. Zachary Broncos — Built for late-November grind-it-out football.\n\nCheck out our full video breakdowns and sideline interviews on YouTube (@3deeplamedia) and follow along in our 2026 Game Log tab.`
-      },
-      {
-        id: 'art-catholic-league-recap',
-        category: 'Game Recaps',
-        title: 'Under the Lights at Tad Gormley: How Trench Control Decided the Catholic League Clash',
-        author: 'Kamron',
-        date: 'Nov 16, 2026',
-        readTime: '4 min read',
-        featured: false,
-        summary: 'On-site notes from New Orleans as fourth-quarter red zone stops and clock-chewing drives swung one of the biggest District 9-5A battles of the fall.',
-        body: `Nothing in Louisiana prep sports matches a packed Friday night at Tad Gormley Stadium in City Park.\n\nFrom the opening kickoff, both defensive fronts dictated the rhythm. Third-and-short conversions became gold, and a late fourth-quarter goal-line stand sealed the victory.\n\nOur crew was on the sideline from pregame warmups through the final whistle—full highlights and postgame reactions are live on youtube.com/@3deeplamedia.`
-      },
-      {
-        id: 'art-nonselect-sleepers',
-        category: 'Sleeper Watch',
-        title: 'Five LHSAA Non-Select Sleepers Dangerous Enough to Crash the Superdome',
-        author: '3DeepLAMedia Staff',
-        date: 'Nov 10, 2026',
-        readTime: '5 min read',
-        featured: false,
-        summary: 'Five double-digit seeds across Classes 3A, 4A, and 5A winning the turnover margin and thriving on the road in November.',
-        body: `Every postseason in the Boot produces road-warrior programs that ignore seeding numbers.\n\nWe spotlight five Non-Select squads whose defensive front sevens, kicking games, and ball-control offenses make them the toughest draws in the bracket.`
-      },
-      {
-        id: 'art-stephens-stadium-history',
-        category: 'Program History',
-        title: 'Vanished Venues of Jefferson Parish: Remembering John Themis Stephens Stadium at Ecole Classique',
-        author: 'Matthew Poyner',
-        date: 'Nov 2, 2026',
-        readTime: '7 min read',
-        featured: false,
-        summary: 'From Sam Barthe Stadium in the 1970s to hosting John Curtis, Crescent City, Lutheran, and Ben Franklin, we trace the full history of Metairie’s unforgettable neighborhood field.',
-        body: `Before high school turf complexes became standardized across the metro area, Jefferson Parish football revolved around intimate neighborhood stadiums.\n\nOriginally built as Sam Barthe Stadium and sold in 1979, John Themis Stephens Stadium at Ecole Classique hosted Crescent City, Lutheran, Ben Franklin, and even John Curtis during the 1970s and 1980s before becoming Ecole Classique’s sole home venue in the early 1990s—closing its storied chapter in October 2020 against Fisher.\n\nExplore the complete venue dossier inside Matthew's History Vault tab.`
-      }
-    ];
-
-    const defaultGamesAttended = [
-      {
-        id: 'game-1',
-        date: 'Nov 20, 2026',
-        round: 'Playoffs',
-        matchup: 'Vandebilt Catholic vs. Madison Prep',
-        score: 'Madison Prep 35, Vandebilt Catholic 21',
-        stadium: 'Memorial Stadium — Baton Rouge, LA',
-        parish: 'East Baton Rouge Parish',
-        notes: 'Select Division II Quarterfinal atmosphere in Baton Rouge. Explosive second-half rushing attack propelled the Chargers.'
-      },
-      {
-        id: 'game-2',
-        date: 'Nov 13, 2026',
-        round: 'Playoffs',
-        matchup: 'Captain Shreve vs. Jesuit',
-        score: 'Jesuit 27, Captain Shreve 20',
-        stadium: 'Tad Gormley Stadium — New Orleans, LA',
-        parish: 'Orleans Parish',
-        notes: 'Our alma mater hosted North Louisiana’s Gators in a thrilling Select Division I playoff battle decided in the final two minutes.'
-      },
-      {
-        id: 'game-3',
-        date: 'Nov 6, 2026',
-        round: 'Regular Season',
-        matchup: 'Edna Karr vs. John Curtis Christian',
-        score: 'Edna Karr 31, John Curtis 14',
-        stadium: 'Joe Yenni Stadium — Metairie, LA',
-        parish: 'Jefferson Parish',
-        notes: 'Classic District 9-5A heavyweight collision in Metairie with standing-room-only crowds on both sides.'
-      },
-      {
-        id: 'game-4',
-        date: 'Oct 23, 2026',
-        round: 'Regular Season',
-        matchup: 'St. Thomas More vs. Teurlings Catholic',
-        score: 'St. Thomas More 38, Teurlings Catholic 28',
-        stadium: 'Cougar Stadium — Lafayette, LA',
-        parish: 'Lafayette Parish',
-        notes: 'Acadiana rivalry night featuring over 850 combined yards of offense and electric atmosphere.'
-      },
-      {
-        id: 'game-5',
-        date: 'Dec 12, 2025',
-        round: 'Prep Classic',
-        matchup: 'LHSAA Division I Select State Championship',
-        score: 'Edna Karr 42, Alexandria 14',
-        stadium: 'Caesars Superdome — New Orleans, LA',
-        parish: 'Orleans Parish',
-        notes: 'Full weekend credentialed coverage from the Caesars Superdome turf for the LHSAA Prep Classic.'
-      }
-    ];
-
+    // =========================================================================
+    // DEFAULT HISTORY VAULT DATA (ARTICLES & GAMES ATTENDED START EMPTY FOR CMS)
+    // =========================================================================
     const defaultHistoryRecords = [
       {
         id: 'hist-stephens-stadium',
@@ -1032,87 +822,6 @@
           { date: 'Early 1990s', opponent: 'Transition to Sole Ecole Classique Home Venue', location: 'Metairie, LA', result: 'HOME', score: 'Spartans', notes: 'Dedicated home turf for Ecole Classique football' },
           { date: 'Oct 2020', opponent: 'Ecole Classique vs. Fisher (Final Varsity Game)', location: 'Metairie, LA', result: 'FINAL', score: 'Historic', notes: 'Last varsity football game played at Stephens Stadium' }
         ]
-      },
-      {
-        id: 'hist-curtis-1980s',
-        era: '1970s–1980s',
-        type: 'Season Schedules',
-        title: '1985 John Curtis Christian Patriots — Undefeated Class 2A Championship Season',
-        record: '15-0 • LHSAA Class 2A State Champions',
-        meta: 'River Ridge, LA • Head Coach J.T. Curtis',
-        summary: 'One of the defining dynasties of 1980s Louisiana high school football, Coach J.T. Curtis’s 1985 Patriots rolled through both out-of-state powers and Louisiana district rivals en route to another Superdome crown.',
-        schedule: [
-          { date: 'Sep 6, 1985', opponent: 'vs. East Jefferson', location: 'Metairie, LA', result: 'W', score: '27-0', notes: 'Shutout opener' },
-          { date: 'Sep 13, 1985', opponent: 'at Riverside Academy', location: 'Reserve, LA', result: 'W', score: '35-7', notes: 'River Parishes road win' },
-          { date: 'Oct 4, 1985', opponent: 'vs. St. Charles Catholic', location: 'Metairie, LA', result: 'W', score: '28-6', notes: 'District dominance' },
-          { date: 'Nov 29, 1985', opponent: 'vs. E.D. White (Quarterfinal)', location: 'Thibodaux, LA', result: 'W', score: '21-7', notes: 'Playoff road victory' },
-          { date: 'Dec 13, 1985', opponent: 'vs. Ferriday (Class 2A State Final)', location: 'Louisiana Superdome', result: 'W', score: '24-6', notes: 'LHSAA State Championship' }
-        ]
-      },
-      {
-        id: 'hist-jesuit-1990s',
-        era: '1990s–2000s',
-        type: 'Classic Matchups',
-        title: '1990s–2000s Catholic League (District 10-5A / 9-5A) Marquee Archives',
-        record: 'Decade Anthology • New Orleans, LA',
-        meta: 'Tad Gormley Stadium & Zephyr Field • Jesuit, Rummel, Shaw, Brother Martin, Holy Cross',
-        summary: 'Complete historical game logs curated by Matthew Poyner covering the fiercest Catholic League battles in New Orleans, including Great American Rivalry games between Jesuit and Holy Cross.',
-        schedule: [
-          { date: 'Oct 1995', opponent: 'Jesuit Blue Jays vs. Holy Cross Tigers', location: 'Tad Gormley Stadium', result: 'W', score: '21-14', notes: 'Historic New Orleans rivalry clash' },
-          { date: 'Nov 1999', opponent: 'Archbishop Rummel vs. Archbishop Shaw', location: 'Joe Yenni Stadium', result: 'W', score: '17-10', notes: 'Westbank vs. Eastbank showdown' },
-          { date: 'Oct 2004', opponent: 'Brother Martin Crusaders vs. Jesuit Blue Jays', location: 'Tad Gormley Stadium', result: 'W', score: '24-21', notes: 'Overtime thriller in City Park' }
-        ]
-      },
-      {
-        id: 'hist-2014-jesuit',
-        era: '2010s–Present',
-        type: 'Season Schedules',
-        title: '2014 Jesuit Blue Jays — Division I Select State Championship Run',
-        record: '12-2 • LHSAA Division I State Champions',
-        meta: 'New Orleans, LA • First Football State Title Since 1960',
-        summary: 'After a 54-year championship drought, the 2014 Jesuit Blue Jays captured the LHSAA Division I Select state title in the Mercedes-Benz Superdome.',
-        schedule: [
-          { date: 'Sep 5, 2014', opponent: 'vs. Warren Easton', location: 'Tad Gormley Stadium', result: 'W', score: '24-21', notes: 'Statement season opener' },
-          { date: 'Oct 17, 2014', opponent: 'vs. Archbishop Rummel', location: 'Tad Gormley Stadium', result: 'W', score: '28-14', notes: 'Catholic League statement win' },
-          { date: 'Nov 28, 2014', opponent: 'vs. Brother Martin (Semifinal)', location: 'Tad Gormley Stadium', result: 'W', score: '37-28', notes: 'Semifinal shootout' },
-          { date: 'Dec 12, 2014', opponent: 'vs. John Curtis Christian (State Final)', location: 'Mercedes-Benz Superdome', result: 'W', score: '17-14', notes: 'LHSAA Division I State Champions' }
-        ]
-      }
-    ];
-
-    const podcastEpisodes = [
-      {
-        id: 'ep-14',
-        epTag: 'SEASON 3 • EPISODE 14',
-        date: 'NOV 2026',
-        durationSec: 2895,
-        durationLabel: '48:15',
-        title: 'LHSAA Playoff Bracket Breakdown, Catholic League Battles & Sleeper Picks',
-        guests: 'Hosted by Kamron, Matthew Poyner & the 3DeepLAMedia Crew',
-        notes: 'We break down every quarterfinal matchup across Select and Non-Select divisions, recap our trip to Tad Gormley, and debate which sleepers can reach the Superdome.',
-        timestamps: '00:00 Intro • 06:40 Top 25 Shakeup • 21:15 Quarterfinal Picks • 38:00 Matthew’s History Minute'
-      },
-      {
-        id: 'ep-13',
-        epTag: 'SEASON 3 • EPISODE 13',
-        date: 'NOV 2026',
-        durationSec: 2540,
-        durationLabel: '42:20',
-        title: 'Remembering Vanished Louisiana Stadiums & The Greatest 1980s Prep Teams',
-        guests: 'Special Historical Deep-Dive led by Matthew Poyner',
-        notes: 'Matthew Poyner opens the History Vault to trace Sam Barthe / John Themis Stephens Stadium at Ecole Classique, 1980s John Curtis powerhouses, and classic New Orleans venues.',
-        timestamps: '00:00 Welcome • 09:10 Stephens Stadium Story • 24:50 1985 John Curtis • 35:30 Listener Mailbag'
-      },
-      {
-        id: 'ep-12',
-        epTag: 'SEASON 3 • EPISODE 12',
-        date: 'OCT 2026',
-        durationSec: 3110,
-        durationLabel: '51:50',
-        title: 'Midseason Statewide Awards, North vs. South Power Balance & Recruiting Risers',
-        guests: 'Hosted by the 4 Jesuit Alumni Co-Founders',
-        notes: 'Midseason MVP frontrunners, breakout underclassmen across Acadiana and North Louisiana, and our favorite road stadium experiences so far.',
-        timestamps: '00:00 Intro • 11:20 Midseason MVPs • 29:00 Recruiting Watch • 44:10 Weekend Itinerary'
       }
     ];
 
@@ -1120,17 +829,12 @@
       {
         handle: '@3deeplamedia',
         tag: 'THE BOOT REPORT',
-        text: 'New statewide LHSAA Top 25 rankings and weekend game logs are up on the site! Watch full game recaps on our YouTube channel (@3deeplamedia).'
+        text: 'Follow @3deeplamedia for live Louisiana high school sports updates, broadcast schedules, and scores!'
       },
       {
         handle: '@3deeplamedia',
-        tag: 'HISTORY VAULT',
-        text: 'Matthew Poyner just added new historical schedules and vanished stadium archives to the History Vault tab. Tap in to explore Louisiana prep football history!'
-      },
-      {
-        handle: '@3deeplamedia',
-        tag: 'PODCAST',
-        text: 'Episode 14 of The 3Deep Podcast is live! Playoff bracket breakdowns, sleeper picks, and Catholic League analysis.'
+        tag: 'BROADCASTS',
+        text: 'Watch our live games and replays on YouTube (@3deeplamedia) and the NFHS Network.'
       }
     ];
 
@@ -1170,8 +874,8 @@
     // =========================================================================
     // CMS JSON DATA LOADER (ARTICLES, GAMES ATTENDED, MATTHEW'S HISTORY)
     // =========================================================================
-    let loadedArticles = defaultArticles.slice();
-    let loadedGamesAttended = defaultGamesAttended.slice();
+    let loadedArticles = [];
+    let loadedGamesAttended = [];
     let loadedHistoryRecords = defaultHistoryRecords.slice();
 
     async function loadCMSJson(path, keyName) {
@@ -1180,7 +884,7 @@
         if (res.ok) {
           const data = await res.json();
           const list = Array.isArray(data) ? data : (Array.isArray(data[keyName]) ? data[keyName] : null);
-          if (list && list.length) return list;
+          if (list) return list;
         }
       } catch (e) {}
       return null;
@@ -1195,7 +899,7 @@
 
       if (articlesJson) loadedArticles = articlesJson;
       if (gamesJson) loadedGamesAttended = gamesJson;
-      if (historyJson) loadedHistoryRecords = historyJson;
+      if (historyJson && historyJson.length) loadedHistoryRecords = historyJson;
 
       renderArticles();
       renderGamesAttended();
@@ -1209,18 +913,28 @@
 
     function renderArticles() {
       const searchVal = (document.getElementById('article-search').value || '').toLowerCase().trim();
+      const featuredSlot = document.getElementById('featured-article-slot');
+      const grid = document.getElementById('articles-grid');
+
+      if (loadedArticles.length === 0) {
+        featuredSlot.innerHTML = '';
+        grid.innerHTML = `
+          <div class="col-span-full bg-card border border-stroke rounded-3xl p-10 text-center space-y-2">
+            <div class="font-display italic font-black text-2xl uppercase text-white">No Articles Published Yet</div>
+            <p class="text-sm text-neutral-400">New stories, rankings, and recaps from the 3DeepLAMedia crew will appear here as they are published.</p>
+          </div>
+        `;
+        return;
+      }
 
       const filtered = loadedArticles.filter(a => {
         const matchCat = activeArticleCategory === 'All Stories' || a.category === activeArticleCategory;
         const matchSearch = !searchVal ||
-          a.title.toLowerCase().includes(searchVal) ||
-          a.summary.toLowerCase().includes(searchVal) ||
-          a.author.toLowerCase().includes(searchVal);
+          (a.title && a.title.toLowerCase().includes(searchVal)) ||
+          (a.summary && a.summary.toLowerCase().includes(searchVal)) ||
+          (a.author && a.author.toLowerCase().includes(searchVal));
         return matchCat && matchSearch;
       });
-
-      const featuredSlot = document.getElementById('featured-article-slot');
-      const grid = document.getElementById('articles-grid');
 
       if (filtered.length === 0) {
         featuredSlot.innerHTML = '';
@@ -1228,24 +942,24 @@
         return;
       }
 
-      const lead = filtered[0];
-      const rest = filtered.slice(1);
+      const lead = filtered.find(a => a.featured) || filtered[0];
+      const rest = filtered.filter(a => a !== lead);
 
       featuredSlot.innerHTML = `
         <article class="bg-card border gold-border rounded-3xl p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6 hover:border-gold-500 transition">
           <div class="space-y-3 max-w-3xl">
             <div class="flex flex-wrap items-center gap-2.5">
               <span class="px-3 py-1 rounded-lg bg-gold-500 text-pure font-display italic font-black uppercase text-xs tracking-wider">FEATURED LEAD</span>
-              <span class="px-3 py-1 rounded-lg bg-elevated border border-stroke text-gold-500 font-display italic font-extrabold uppercase text-xs tracking-wider">${lead.category}</span>
-              <span class="font-mono text-xs text-neutral-400">${lead.date} &bull; ${lead.readTime || '5 min read'}</span>
+              <span class="px-3 py-1 rounded-lg bg-elevated border border-stroke text-gold-500 font-display italic font-extrabold uppercase text-xs tracking-wider">${lead.category || 'Story'}</span>
+              <span class="font-mono text-xs text-neutral-400">${lead.date || ''} &bull; ${lead.readTime || '5 min read'}</span>
             </div>
             <h2 class="font-display italic font-black text-3xl sm:text-4xl uppercase text-white leading-tight">
               ${lead.title}
             </h2>
             <p class="text-sm sm:text-base text-neutral-300 leading-relaxed">
-              ${lead.summary}
+              ${lead.summary || ''}
             </p>
-            <div class="font-mono text-xs text-neutral-400">By <span class="text-white font-semibold">${lead.author}</span></div>
+            <div class="font-mono text-xs text-neutral-400">By <span class="text-white font-semibold">${lead.author || '3DeepLAMedia'}</span></div>
           </div>
           <div class="shrink-0">
             <button type="button" onclick="openArticleReader('${lead.id}')" class="w-full lg:w-auto px-6 py-3.5 rounded-xl bg-gold-500 hover:bg-gold-400 text-pure font-display italic font-black uppercase tracking-wider text-sm transition">
@@ -1260,19 +974,19 @@
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
               <span class="px-3 py-1 rounded-lg bg-elevated border gold-border text-gold-500 font-display italic font-extrabold uppercase text-xs tracking-wider">
-                ${art.category}
+                ${art.category || 'Story'}
               </span>
-              <span class="font-mono text-[11px] text-neutral-400">${art.date}</span>
+              <span class="font-mono text-[11px] text-neutral-400">${art.date || ''}</span>
             </div>
             <h3 class="font-display italic font-black text-2xl uppercase text-white leading-tight mb-3 group-hover:text-gold-500 transition">
               ${art.title}
             </h3>
             <p class="text-sm text-neutral-300 leading-relaxed mb-5">
-              ${art.summary}
+              ${art.summary || ''}
             </p>
           </div>
           <div class="pt-4 border-t border-stroke flex items-center justify-between gap-2">
-            <span class="font-mono text-xs text-neutral-400">By ${art.author}</span>
+            <span class="font-mono text-xs text-neutral-400">By ${art.author || '3DeepLAMedia'}</span>
             <button type="button" onclick="openArticleReader('${art.id}')" class="text-gold-500 hover:text-gold-300 font-display italic font-black uppercase text-sm tracking-wider">
               Read Story &rarr;
             </button>
@@ -1297,15 +1011,15 @@
     function openArticleReader(id) {
       const art = loadedArticles.find(a => a.id === id);
       if (!art) return;
-      document.getElementById('reader-category').textContent = art.category;
+      document.getElementById('reader-category').textContent = art.category || 'Article';
       document.getElementById('reader-title').textContent = art.title;
-      document.getElementById('reader-byline').textContent = `By ${art.author} • ${art.date} • ${art.readTime || '5 min read'}`;
-      document.getElementById('reader-body').textContent = art.body;
+      document.getElementById('reader-byline').textContent = `By ${art.author || '3DeepLAMedia'} • ${art.date || ''} • ${art.readTime || '5 min read'}`;
+      document.getElementById('reader-body').textContent = art.body || '';
       document.getElementById('article-reader-modal').classList.remove('hidden');
     }
 
     // =========================================================================
-    // GAMES ATTENDED ("2026 GAME LOG")
+    // GAMES ATTENDED ("GAME LOG")
     // =========================================================================
     let activeGameRound = 'ALL';
 
@@ -1313,8 +1027,8 @@
       const list = loadedGamesAttended;
       const searchVal = (document.getElementById('games-search').value || '').toLowerCase().trim();
 
-      const uniqueParishes = new Set(list.map(g => g.parish)).size;
-      const uniqueStadiums = new Set(list.map(g => g.stadium)).size;
+      const uniqueParishes = new Set(list.map(g => g.parish).filter(Boolean)).size;
+      const uniqueStadiums = new Set(list.map(g => g.stadium).filter(Boolean)).size;
       const playoffCount = list.filter(g => g.round === 'Playoffs' || g.round === 'Prep Classic').length;
 
       document.getElementById('games-stats-strip').innerHTML = `
@@ -1336,16 +1050,27 @@
         </div>
       `;
 
+      const container = document.getElementById('games-attended-list');
+
+      if (list.length === 0) {
+        container.innerHTML = `
+          <div class="bg-card border border-stroke rounded-3xl p-10 text-center space-y-2">
+            <div class="font-display italic font-black text-2xl uppercase text-white">No Games Logged Yet</div>
+            <p class="text-sm text-neutral-400">Our official attended game log will appear here once added by the 3DeepLAMedia crew.</p>
+          </div>
+        `;
+        return;
+      }
+
       const filtered = list.filter(g => {
         const matchRound = activeGameRound === 'ALL' || g.round === activeGameRound;
         const matchSearch = !searchVal ||
-          g.matchup.toLowerCase().includes(searchVal) ||
-          g.stadium.toLowerCase().includes(searchVal) ||
-          g.parish.toLowerCase().includes(searchVal);
+          (g.matchup && g.matchup.toLowerCase().includes(searchVal)) ||
+          (g.stadium && g.stadium.toLowerCase().includes(searchVal)) ||
+          (g.parish && g.parish.toLowerCase().includes(searchVal));
         return matchRound && matchSearch;
       });
 
-      const container = document.getElementById('games-attended-list');
       if (filtered.length === 0) {
         container.innerHTML = `<div class="bg-card border border-stroke rounded-2xl p-8 text-center text-neutral-400">No games found matching that filter.</div>`;
         return;
@@ -1356,24 +1081,24 @@
           <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
             <div class="space-y-1.5">
               <div class="flex flex-wrap items-center gap-2.5">
-                <span class="font-mono text-xs text-gold-500 font-bold">${g.date}</span>
-                <span class="px-2.5 py-0.5 rounded-md bg-elevated border gold-border font-display italic font-extrabold uppercase text-[11px] text-white">${g.round}</span>
-                <span class="font-mono text-xs text-neutral-400">${g.stadium} (${g.parish})</span>
+                <span class="font-mono text-xs text-gold-500 font-bold">${g.date || ''}</span>
+                <span class="px-2.5 py-0.5 rounded-md bg-elevated border gold-border font-display italic font-extrabold uppercase text-[11px] text-white">${g.round || ''}</span>
+                <span class="font-mono text-xs text-neutral-400">${g.stadium || ''} ${g.parish ? `(${g.parish})` : ''}</span>
               </div>
               <h3 class="font-display italic font-black text-2xl sm:text-3xl uppercase text-white">
                 ${g.matchup}
               </h3>
               <p class="text-xs sm:text-sm text-neutral-300 leading-relaxed max-w-3xl">
-                ${g.notes}
+                ${g.notes || ''}
               </p>
             </div>
 
             <div class="flex flex-row lg:flex-col items-center lg:items-end justify-between gap-3 shrink-0 border-t lg:border-t-0 pt-3 lg:pt-0 border-stroke">
               <div class="px-3.5 py-1.5 rounded-xl bg-pure border gold-border font-mono text-xs sm:text-sm font-bold text-gold-500">
-                ${g.score}
+                ${g.score || ''}
               </div>
               <a href="https://www.youtube.com/@3deeplamedia" target="_blank" rel="noopener noreferrer" class="text-xs font-display italic font-extrabold uppercase tracking-wider text-neutral-300 hover:text-gold-500 transition">
-                Watch Recap on YouTube &nearr;
+                Watch on YouTube &nearr;
               </a>
             </div>
           </div>
@@ -1426,10 +1151,10 @@
         const matchEra = activeHistEra === 'All Eras' || r.era === activeHistEra;
         const matchType = activeHistType === 'All Records' || r.type === activeHistType;
         const matchSearch = !searchVal ||
-          r.title.toLowerCase().includes(searchVal) ||
-          r.summary.toLowerCase().includes(searchVal) ||
+          (r.title && r.title.toLowerCase().includes(searchVal)) ||
+          (r.summary && r.summary.toLowerCase().includes(searchVal)) ||
           (r.meta && r.meta.toLowerCase().includes(searchVal)) ||
-          (r.schedule && r.schedule.some(row => row.opponent.toLowerCase().includes(searchVal) || row.location.toLowerCase().includes(searchVal)));
+          (r.schedule && r.schedule.some(row => (row.opponent && row.opponent.toLowerCase().includes(searchVal)) || (row.location && row.location.toLowerCase().includes(searchVal))));
         return matchEra && matchType && matchSearch;
       });
 
@@ -1445,16 +1170,16 @@
             <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-4">
               <div class="space-y-2 max-w-4xl">
                 <div class="flex flex-wrap items-center gap-2">
-                  <span class="px-3 py-1 rounded-lg bg-gold-500 text-pure font-display italic font-black uppercase text-xs tracking-wider">${rec.era}</span>
-                  <span class="px-3 py-1 rounded-lg bg-elevated border gold-border text-gold-500 font-display italic font-extrabold uppercase text-xs tracking-wider">${rec.type}</span>
-                  <span class="font-mono text-xs text-neutral-400">${rec.record}</span>
+                  <span class="px-3 py-1 rounded-lg bg-gold-500 text-pure font-display italic font-black uppercase text-xs tracking-wider">${rec.era || ''}</span>
+                  <span class="px-3 py-1 rounded-lg bg-elevated border gold-border text-gold-500 font-display italic font-extrabold uppercase text-xs tracking-wider">${rec.type || ''}</span>
+                  <span class="font-mono text-xs text-neutral-400">${rec.record || ''}</span>
                 </div>
                 <h2 class="font-display italic font-black text-2xl sm:text-4xl uppercase text-white leading-tight">
                   ${rec.title}
                 </h2>
                 <div class="font-mono text-xs text-gold-500">${rec.meta || 'Louisiana High School Football Archive'}</div>
                 <p class="text-sm text-neutral-300 leading-relaxed pt-1">
-                  ${rec.summary}
+                  ${rec.summary || ''}
                 </p>
               </div>
 
@@ -1478,12 +1203,12 @@
                 <tbody class="divide-y divide-stroke/60 text-xs sm:text-sm">
                   ${(rec.schedule || []).map(row => `
                     <tr class="hover:bg-elevated/60">
-                      <td class="py-3 pr-4 font-mono text-xs text-neutral-400 whitespace-nowrap">${row.date}</td>
-                      <td class="py-3 pr-4 font-semibold text-white">${row.opponent}</td>
-                      <td class="py-3 pr-4 text-neutral-300">${row.location}</td>
-                      <td class="py-3 pr-4 font-mono text-xs font-bold text-gold-500">${row.result}</td>
-                      <td class="py-3 pr-4 font-mono text-xs text-white whitespace-nowrap">${row.score}</td>
-                      <td class="py-3 text-neutral-400 text-xs">${row.notes}</td>
+                      <td class="py-3 pr-4 font-mono text-xs text-neutral-400 whitespace-nowrap">${row.date || ''}</td>
+                      <td class="py-3 pr-4 font-semibold text-white">${row.opponent || ''}</td>
+                      <td class="py-3 pr-4 text-neutral-300">${row.location || ''}</td>
+                      <td class="py-3 pr-4 font-mono text-xs font-bold text-gold-500">${row.result || ''}</td>
+                      <td class="py-3 pr-4 font-mono text-xs text-white whitespace-nowrap">${row.score || ''}</td>
+                      <td class="py-3 text-neutral-400 text-xs">${row.notes || ''}</td>
                     </tr>
                   `).join('')}
                 </tbody>
@@ -1524,124 +1249,7 @@
     document.getElementById('history-search').addEventListener('input', renderHistoryVault);
 
     // =========================================================================
-    // PODCAST ("THE 3DEEP PODCAST")
-    // =========================================================================
-    let podIsPlaying = false;
-    let podCurrentSec = 522;
-    let podTotalSec = 2895;
-    let podSpeeds = [1.0, 1.25, 1.5];
-    let podSpeedIdx = 0;
-    let podInterval = null;
-    let audioCtx = null;
-
-    function playSubtleClickTone(freq = 520) {
-      try {
-        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-        const osc = audioCtx.createOscillator();
-        const gain = audioCtx.createGain();
-        const vol = (document.getElementById('pod-volume').value || 80) / 100;
-        osc.type = 'sine';
-        osc.frequency.value = freq;
-        gain.gain.setValueAtTime(0.03 * vol, audioCtx.currentTime);
-        gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.08);
-        osc.connect(gain);
-        gain.connect(audioCtx.destination);
-        osc.start();
-        osc.stop(audioCtx.currentTime + 0.09);
-      } catch (e) {}
-    }
-
-    function formatTime(sec) {
-      const s = Math.max(0, Math.floor(sec));
-      const m = Math.floor(s / 60);
-      const rem = s % 60;
-      return `${String(m).padStart(2, '0')}:${String(rem).padStart(2, '0')}`;
-    }
-
-    function updatePodcastUI() {
-      const pct = Math.min(100, Math.max(0, (podCurrentSec / podTotalSec) * 100));
-      document.getElementById('pod-progress-fill').style.width = `${pct}%`;
-      document.getElementById('pod-time-elapsed').textContent = formatTime(podCurrentSec);
-      document.getElementById('pod-time-total').textContent = formatTime(podTotalSec);
-      document.getElementById('pod-play-icon').innerHTML = podIsPlaying ? '&#10074;&#10074;' : '&#9654;';
-      document.getElementById('pod-play-label').textContent = podIsPlaying ? 'Pause Episode' : 'Play Episode';
-    }
-
-    function togglePodcastPlay() {
-      podIsPlaying = !podIsPlaying;
-      playSubtleClickTone(podIsPlaying ? 620 : 420);
-      if (podIsPlaying) {
-        podInterval = setInterval(() => {
-          podCurrentSec += podSpeeds[podSpeedIdx];
-          if (podCurrentSec >= podTotalSec) {
-            podCurrentSec = 0;
-            podIsPlaying = false;
-            clearInterval(podInterval);
-          }
-          updatePodcastUI();
-        }, 1000);
-      } else {
-        clearInterval(podInterval);
-      }
-      updatePodcastUI();
-    }
-
-    function skipPodcast(delta) {
-      podCurrentSec = Math.min(podTotalSec, Math.max(0, podCurrentSec + delta));
-      playSubtleClickTone(480);
-      updatePodcastUI();
-    }
-
-    function cyclePodcastSpeed() {
-      podSpeedIdx = (podSpeedIdx + 1) % podSpeeds.length;
-      document.getElementById('pod-speed-btn').textContent = `${podSpeeds[podSpeedIdx].toFixed(2).replace('.00', '.0')}x`;
-    }
-
-    document.getElementById('pod-progress-track').addEventListener('click', (e) => {
-      const rect = e.currentTarget.getBoundingClientRect();
-      const ratio = Math.min(1, Math.max(0, (e.clientX - rect.left) / rect.width));
-      podCurrentSec = Math.floor(ratio * podTotalSec);
-      updatePodcastUI();
-    });
-
-    function loadPodcastEpisode(idx) {
-      const ep = podcastEpisodes[idx];
-      if (!ep) return;
-      document.getElementById('pod-now-ep').textContent = ep.epTag;
-      document.getElementById('pod-now-date').textContent = `${ep.date} • ${ep.durationLabel}`;
-      document.getElementById('pod-now-title').textContent = ep.title;
-      document.getElementById('pod-now-guests').textContent = ep.guests;
-      podTotalSec = ep.durationSec;
-      podCurrentSec = 0;
-      if (!podIsPlaying) togglePodcastPlay();
-      else updatePodcastUI();
-      showToast(`Loaded: ${ep.epTag}`);
-    }
-
-    function renderPodcastArchive() {
-      const container = document.getElementById('podcast-episodes-list');
-      container.innerHTML = podcastEpisodes.map((ep, idx) => `
-        <article class="bg-card border border-stroke hover:border-gold-500 rounded-2xl p-5 sm:p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4 transition">
-          <div class="space-y-2 max-w-3xl">
-            <div class="flex flex-wrap items-center gap-2.5">
-              <span class="px-2.5 py-0.5 rounded bg-elevated border gold-border font-mono text-xs text-gold-500 font-bold">${ep.epTag}</span>
-              <span class="font-mono text-xs text-neutral-400">${ep.date} &bull; ${ep.durationLabel}</span>
-            </div>
-            <h3 class="font-display italic font-black text-2xl uppercase text-white">${ep.title}</h3>
-            <p class="text-xs sm:text-sm text-neutral-300 leading-relaxed">${ep.notes}</p>
-            <div class="font-mono text-[11px] text-neutral-400">${ep.timestamps}</div>
-          </div>
-          <div class="shrink-0">
-            <button type="button" onclick="loadPodcastEpisode(${idx})" class="w-full lg:w-auto px-5 py-3 rounded-xl bg-gold-500 hover:bg-gold-400 text-pure font-display italic font-black uppercase tracking-wider text-xs sm:text-sm transition">
-              &#9654; Play Episode
-            </button>
-          </div>
-        </article>
-      `).join('');
-    }
-
-    // =========================================================================
-    // CONTACT, DONATE & NEWSLETTER
+    // CONTACT, VENMO SUPPORT & NEWSLETTER
     // =========================================================================
     function renderXWireFallback() {
       document.getElementById('x-wire-fallback').innerHTML = xFallbackPosts.map(p => `
@@ -1689,13 +1297,13 @@
         });
       } catch (err) {}
 
-      statusBox.textContent = `You're subscribed to Three Deep Weekly (${formData.get('email')})! Look out for our next LHSAA dispatch.`;
+      statusBox.textContent = `You're subscribed to Three Deep Weekly (${formData.get('email')})!`;
       statusBox.classList.remove('hidden');
       form.reset();
       showToast('Subscribed to Three Deep Weekly!');
     });
 
-    let donationFrequency = 'One-Time Gift';
+    // Venmo Support State
     let donationAmount = 25;
 
     const impactDescriptions = {
@@ -1704,19 +1312,6 @@
       50: '$50 funds audio/video storage drives and archival digitization for Matthew’s History Vault.',
       100: '$100 sponsors a full weekend road trip covering multiple Louisiana playoff games.'
     };
-
-    function setDonationFrequency(freq) {
-      donationFrequency = freq;
-      const onceBtn = document.getElementById('don-freq-once');
-      const monthBtn = document.getElementById('don-freq-monthly');
-      if (freq === 'One-Time Gift') {
-        onceBtn.className = 'px-5 py-2 rounded-lg bg-gold-500 text-pure font-display italic font-black uppercase text-xs sm:text-sm tracking-wider transition';
-        monthBtn.className = 'px-5 py-2 rounded-lg text-neutral-300 hover:text-white font-display italic font-extrabold uppercase text-xs sm:text-sm tracking-wider transition';
-      } else {
-        monthBtn.className = 'px-5 py-2 rounded-lg bg-gold-500 text-pure font-display italic font-black uppercase text-xs sm:text-sm tracking-wider transition';
-        onceBtn.className = 'px-5 py-2 rounded-lg text-neutral-300 hover:text-white font-display italic font-extrabold uppercase text-xs sm:text-sm tracking-wider transition';
-      }
-    }
 
     function selectDonationAmount(amt) {
       donationAmount = amt;
@@ -1728,7 +1323,7 @@
           btn.className = 'don-amt-btn py-3.5 rounded-xl bg-card border border-stroke hover:border-gold-500 font-display italic font-black text-2xl text-white transition';
         }
       });
-      document.getElementById('don-impact-banner').textContent = impactDescriptions[amt] || `$${amt} directly supports independent Louisiana high school football journalism.`;
+      document.getElementById('don-impact-banner').textContent = impactDescriptions[amt] || `$${amt} directly supports independent Louisiana high school sports journalism.`;
     }
 
     document.getElementById('don-custom-input').addEventListener('input', (e) => {
@@ -1742,13 +1337,11 @@
       }
     });
 
-    function triggerDonation(method) {
-      const note = document.getElementById('don-note').value.trim();
+    function triggerVenmoConfirmation() {
       const box = document.getElementById('donation-confirmation');
-      document.getElementById('don-conf-title').textContent = `Ready to Complete Your $${donationAmount} ${donationFrequency}`;
-      document.getElementById('don-conf-text').textContent = `Selected Method: ${method}${note ? ` • Shoutout: "${note}"` : ''}. Thank you for helping 4 Jesuit alumni keep Louisiana high school football coverage free and independent!`;
+      document.getElementById('don-conf-title').textContent = `Opening Venmo (@3deeplamedia) for $${donationAmount}`;
+      document.getElementById('don-conf-text').textContent = `Thank you for supporting 3DeepLAMedia via Venmo (@3deeplamedia)!`;
       box.classList.remove('hidden');
-      showToast(`Selected ${method} ($${donationAmount})`);
     }
 
     function closeModal(id) {
@@ -1779,9 +1372,7 @@
     renderGamesAttended();
     renderHistoryVault();
     initAllCMSData();
-    renderPodcastArchive();
     renderXWireFallback();
-    updatePodcastUI();
 
     const initialHash = (window.location.hash || '').replace('#', '').toLowerCase();
     if (validTabs.includes(initialHash)) {
