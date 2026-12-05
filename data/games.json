@@ -1,1 +1,14 @@
-{"games": []}
+{
+  "games": [
+    {
+      "id": "South Plaquemines vs North Iberville",
+      "date": "November 28, 2025",
+      "round": "Playoffs",
+      "matchup": "South Plaquemines vs North Iberville",
+      "score": "South Plaquemines 27-12 North Iberville",
+      "stadium": "South Plaquemines Stadium, Buras",
+      "parish": "Plaquemines Parish",
+      "notes": "Our first ever game as 3DeepLAMedia"
+    }
+  ]
+}
