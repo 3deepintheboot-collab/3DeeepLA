@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: 3deepintheboot-collab/3DeEepLA
+  repo: 3deepintheboot-collab/3DeeepLA
   branch: main
 
 media_folder: "images/uploads"
