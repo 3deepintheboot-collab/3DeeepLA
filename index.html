@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>3DEEPLA MEDIA — Three Deep in the Boot (@3deeplamedia)</title>
+  <title>3DEEPLA MEDIA (@3deeplamedia)</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -379,7 +379,7 @@
                   THREE DEEP IN THE BOOT <span class="text-gold-500">PODCAST</span>
                 </h1>
                 <p class="text-sm sm:text-base text-neutral-200 leading-relaxed">
-                  Hosted by <strong>Matthew Poyner</strong> alongside the 3DeepLAMedia crew, <em>Three Deep in the Boot</em> delivers unfiltered Louisiana high school sports talk&mdash;covering weekly statewide rankings, playoff bracket breakdowns, Friday night game recaps, sleeper watchlists, and deep-dive Louisiana prep history.
+                  Hosted by <strong>Matthew Poyner</strong> , <em>Three Deep in the Boot</em> delivers unfiltered Louisiana high school sports talk&mdash;covering weekly statewide rankings, playoff bracket breakdowns, Friday night game recaps, sleeper watchlists, and deep-dive Louisiana prep history.
                 </p>
                 <p class="text-xs sm:text-sm text-neutral-400 leading-relaxed">
                   Listen or watch full episodes on your preferred platform below:
@@ -1307,10 +1307,10 @@
     let donationAmount = 25;
 
     const impactDescriptions = {
-      10: '$10 covers stadium admission and game-day sideline rosters for our crew.',
+      10: '$10 covers game-day expenses for our crew.',
       25: '$25 covers a full tank of Friday night gas to cover an out-of-parish LHSAA matchup.',
-      50: '$50 funds audio/video storage drives and archival digitization for Matthew’s History Vault.',
-      100: '$100 sponsors a full weekend road trip covering multiple Louisiana playoff games.'
+      50: '$50 funds audio/video storage drives.',
+      100: '$100 sponsors a full weekend covering multiple Louisiana playoff games.'
     };
 
     function selectDonationAmount(amt) {
@@ -1333,14 +1333,14 @@
         document.querySelectorAll('.don-amt-btn').forEach(btn => {
           btn.className = 'don-amt-btn py-3.5 rounded-xl bg-card border border-stroke hover:border-gold-500 font-display italic font-black text-2xl text-white transition';
         });
-        document.getElementById('don-impact-banner').textContent = `$${val} directly supports Friday night travel, sideline equipment, and historical preservation.`;
+        document.getElementById('don-impact-banner').textContent = `$${val} directly supports Friday night travel, equipment, and historical preservation.`;
       }
     });
 
     function triggerVenmoConfirmation() {
       const box = document.getElementById('donation-confirmation');
-      document.getElementById('don-conf-title').textContent = `Opening Venmo (@3deeplamedia) for $${donationAmount}`;
-      document.getElementById('don-conf-text').textContent = `Thank you for supporting 3DeepLAMedia via Venmo (@3deeplamedia)!`;
+      document.getElementById('don-conf-title').textContent = `Opening Venmo (@threedeepla) for $${donationAmount}`;
+      document.getElementById('don-conf-text').textContent = `Thank you for supporting 3DeepLAMedia via Venmo (@threedeepla)!`;
       box.classList.remove('hidden');
     }
 
