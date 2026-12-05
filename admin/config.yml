@@ -2,6 +2,8 @@ backend:
   name: github
   repo: 3deepintheboot-collab/3DeeepLA
   branch: main
+  base_url: https://3deeepla.3deepintheboot.workers.dev/
+  auth_endpoint: api/auth
 
 media_folder: "images/uploads"
 public_folder: "/images/uploads"
@@ -22,8 +24,8 @@ collections:
               - { label: "ID (unique slug)", name: "id", widget: "string" }
               - { label: "Category", name: "category", widget: "select", options: ["Statewide Rankings", "Game Recaps", "Sleeper Watch", "Program History"] }
               - { label: "Title", name: "title", widget: "string" }
-              - { label: "Author", name: "author", widget: "string", default: "Kamron & Matthew Poyner" }
-              - { label: "Date", name: "date", widget: "string", placeholder: "Dec 4, 2026" }
+              - { label: "Author", name: "author", widget: "string", default: "Matthew Poyner" }
+              - { label: "Date", name: "date", widget: "string", placeholder: "Dec 5, 2026" }
               - { label: "Read Time", name: "readTime", widget: "string", default: "5 min read" }
               - { label: "Featured Lead", name: "featured", widget: "boolean", default: false }
               - { label: "Summary", name: "summary", widget: "text" }
@@ -39,7 +41,7 @@ collections:
             summary: "{{fields.date}} — {{fields.matchup}}"
             fields:
               - { label: "ID", name: "id", widget: "string" }
-              - { label: "Date", name: "date", widget: "string", placeholder: "Dec 4, 2026" }
+              - { label: "Date", name: "date", widget: "string", placeholder: "Dec 5, 2026" }
               - { label: "Round / Stage", name: "round", widget: "select", options: ["Regular Season", "Playoffs", "Prep Classic"] }
               - { label: "Matchup", name: "matchup", widget: "string" }
               - { label: "Final Score", name: "score", widget: "string" }
