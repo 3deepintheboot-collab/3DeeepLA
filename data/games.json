@@ -1,16 +1,6 @@
 {
   "games": [
     {
-      "id": "South Plaquemines vs North Iberville",
-      "date": "November 28, 2025",
-      "round": "Playoffs",
-      "matchup": "South Plaquemines vs North Iberville",
-      "score": "South Plaquemines 27-12 North Iberville",
-      "stadium": "South Plaquemines Hurricane Stadium, Buras",
-      "parish": "Plaquemines Parish",
-      "notes": "Our first ever game as 3DeepLAMedia"
-    },
-    {
       "id": "St. Martins vs Haynes",
       "date": "August 28, 2026",
       "round": "Regular Season",
@@ -61,14 +51,54 @@
       "notes": "Rain, Reed Arrived Late with Theatrics, Late Start"
     },
     {
-      "id": "October 30, 2026 - Chalmette vs Brother Martin",
-      "date": "October 30, 2026",
+      "id": "Lakeshore vs Salmen",
+      "matchup": "Lakeshore vs Salmen",
+      "date": "Oct 16, 2026",
       "round": "Regular Season",
-      "matchup": "Chalmette vs Brother Martin",
-      "score": "Brother Martin 27-21 Chalmette",
-      "stadium": "Bobby Nuss Stadium, Chalmette",
-      "parish": "St. Bernard",
-      "notes": "Closest Chalmette Catholic League game in 2026. Super chippy and odd environment."
+      "score": "Salmen 20 - Lakeshore 17",
+      "stadium": "Spartan Stadium, Slidell",
+      "parish": "St. Tammany Parish",
+      "notes": "Windy, Ruckus Environment, Close Game"
+    },
+    {
+      "id": "Haynesville vs Kentwood",
+      "matchup": "Haynesville vs Kentwood",
+      "round": "Regular Season",
+      "date": "Nov 6, 2026",
+      "score": "Kentwood 28 - Haynesville 3",
+      "stadium": "Kentwood Stadium, Kentwood",
+      "parish": "Tangipahoa",
+      "notes": "Dominant performance by the Roos in an Historic Regular Season Match up"
+    },
+    {
+      "id": " Southside vs Slidell",
+      "date": " Nov 13, 2026",
+      "round": "Playoffs",
+      "matchup": " Southside vs Slidell Bi-District (Round 1)",
+      "score": "Southside 56 - Slidell 54",
+      "stadium": "L.V. Mcginty Stadium, Slidell",
+      "parish": "St. Tammany Parish",
+      "notes": "High Scoring Matchup coming down to a bothced PAT 2-pt conversion, record viewership"
+    },
+    {
+      "id": "South Plaquemines vs North Iberville",
+      "date": "November 28, 2025",
+      "round": "Playoffs",
+      "matchup": "South Plaquemines vs North Iberville",
+      "score": "South Plaquemines 27-12 North Iberville",
+      "stadium": "South Plaquemines Stadium, Buras",
+      "parish": "Plaquemines Parish",
+      "notes": "Our first ever game as 3DeepLAMedia"
+    },
+    {
+      "id": "Prairieville vs Northshore",
+      "date": " Nov 20, 2026",
+      "round": "Playoffs",
+      "matchup": "Prairieville @ Northshore",
+      "score": "Prairieville 27- 10 Northshore",
+      "stadium": "Northsore Panther Stadium, Slidell",
+      "parish": "St. Tammany Parish",
+      "notes": "Great Game, over 15k+ Views, Upset Pulled Off"
     }
   ]
 }
