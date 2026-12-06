@@ -59,6 +59,16 @@
       "stadium": "South Plaquemines Hurricane Stadium, Buras",
       "parish": "Plaquemines Parish",
       "notes": "Rain, Reed Arrived Late with Theatrics, Late Start"
+    },
+    {
+      "id": "Lakeshore vs Salmen",
+      "matchup": "Lakeshore vs Salmen",
+      "date": "Oct 16, 2026",
+      "round": "Regular Season",
+      "score": "Salmen 20 - Lakeshore 17",
+      "stadium": "Spartan Stadium, Slidell",
+      "parish": "St. Tammany Parish",
+      "notes": "Windy, Ruckus Environment, Close Game"
     }
   ]
 }
