@@ -39,6 +39,16 @@
       "stadium": "Memorial Stadium, Baton Rouge",
       "parish": "East Baton Rouge Parish",
       "notes": "Record Breaking Audience - Thursday Night"
+    },
+    {
+      "id": "Brother Martin vs Warren Easton",
+      "matchup": "Brother Martin vs Warren Easton",
+      "date": "September 18. 2026",
+      "round": "Regular Season",
+      "score": "Brother Martin 56 - Warren Easton 6",
+      "stadium": "Tad Gormley Stadium, New Orleans",
+      "parish": "Orleans Parish",
+      "notes": "Blowout"
     }
   ]
 }
