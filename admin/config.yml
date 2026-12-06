@@ -2,7 +2,7 @@ backend:
   name: github
   repo: 3deepintheboot-collab/3DeeepLA
   branch: main
-  base_url: https://3deeepla.3deepintheboot.workers.dev/
+  base_url: https://www.3deeplamedia.org
   auth_endpoint: api/auth
 
 media_folder: "images/uploads"
