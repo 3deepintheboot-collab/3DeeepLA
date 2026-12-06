@@ -41,6 +41,16 @@
       "notes": "Record Breaking Audience - Thursday Night"
     },
     {
+      "id": "Sarah T. Reed vs South Plaquemines",
+      "date": "Oct 8, 2026",
+      "matchup": "Sarah T. Reed vs South Plaquemines",
+      "round": "Regular Season",
+      "score": "S.P. 33 - Reed 6",
+      "stadium": "South Plaquemines Hurricane Stadium, Buras",
+      "parish": "Plaquemines Parish",
+      "notes": "Rain, Reed Arrived Late with Theatrics, Late Start"
+    },
+    {
       "id": "Brother Martin vs Warren Easton",
       "matchup": "Brother Martin vs Warren Easton",
       "date": "September 18. 2026",
@@ -51,14 +61,14 @@
       "notes": "Blowout"
     },
     {
-      "id": "Sarah T. Reed vs South Plaquemines",
-      "date": "Oct 8, 2026",
-      "matchup": "Sarah T. Reed vs South Plaquemines",
+      "id": "Brother Martin vs Karr",
+      "date": "October 2, 2026",
       "round": "Regular Season",
-      "score": "S.P. 33 - Reed 6",
-      "stadium": "South Plaquemines Hurricane Stadium, Buras",
-      "parish": "Plaquemines Parish",
-      "notes": "Rain, Reed Arrived Late with Theatrics, Late Start"
+      "matchup": "Brother Martin vs Edna Karr",
+      "score": "Edna Karr 25 - Brother Martin 21",
+      "stadium": "Strawberry Stadium, Hammond",
+      "parish": "Tangipahoa Parish",
+      "notes": "Sideline Coverage / No 3Deep Broadcast"
     },
     {
       "id": "October 30, 2026 - Chalmette vs Brother Martin",
@@ -99,16 +109,6 @@
       "stadium": "Memorial Stadium, Baton Rouge",
       "parish": "East Baton Rouge",
       "notes": "Madison Prep dominated this quarterfinal game."
-    },
-    {
-      "id": "Brother Martin vs Karr",
-      "date": "October 2, 2026",
-      "round": "Regular Season",
-      "matchup": "Brother Martin vs Edna Karr",
-      "score": "Edna Karr 25 - Brother Martin 21",
-      "stadium": "Strawberry Stadium, Hammond",
-      "parish": "Tangipahoa Parish",
-      "notes": "Sideline Coverage / No 3Deep Broadcast"
     }
   ]
 }
