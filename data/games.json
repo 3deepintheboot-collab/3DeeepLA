@@ -71,6 +71,16 @@
       "notes": "Sideline Coverage / No 3Deep Broadcast"
     },
     {
+      "id": "St. Augustine vs Edna Karr",
+      "date": "December 13, 2025",
+      "round": "Prep Classic",
+      "matchup": "Edna Karr vs St. Augustine",
+      "score": "Edna Karr 49 - St. Augustine 14",
+      "stadium": "Superdome, New Orleans",
+      "parish": "Orleans Parish",
+      "notes": "State Championship Game / Sideline Coverage / No 3Deep Broadcast"
+    },
+    {
       "id": "October 30, 2026 - Chalmette vs Brother Martin",
       "date": "October 30, 2026",
       "round": "Regular Season",
@@ -109,6 +119,16 @@
       "stadium": "Memorial Stadium, Baton Rouge",
       "parish": "East Baton Rouge",
       "notes": "Madison Prep dominated this quarterfinal game."
+    },
+    {
+      "id": "Ruston vs Ouachita Parish",
+      "date": "December 13, 2026",
+      "round": "Prep Classic",
+      "matchup": "Ruston vs Ouachita Parish",
+      "score": "Ruston 20 - Ouachita Parish 21",
+      "stadium": "Superdome, New Orleans",
+      "parish": "Orleans Parish",
+      "notes": "State Championship Game / Sideline Coverage / No 3Deep Broadcast "
     }
   ]
 }
