@@ -29,6 +29,16 @@
       "stadium": "Bulldog Stadium (The Dog Yard), Lutcher",
       "parish": "St. James",
       "notes": "First Regular Season Game of 2026-2027 Season"
+    },
+    {
+      "id": "U-High vs Madison Prep",
+      "matchup": "U-High vs Madison Prep",
+      "date": "September 10, 2026",
+      "round": "Regular Season",
+      "score": "U-High 21 - 38 Madison Prep ",
+      "stadium": "Memorial Stadium, Baton Rouge",
+      "parish": "East Baton Rouge Parish",
+      "notes": "Record Breaking Audience - Thursday Night"
     }
   ]
 }
