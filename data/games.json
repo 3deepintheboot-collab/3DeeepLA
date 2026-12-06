@@ -9,6 +9,16 @@
       "stadium": "South Plaquemines Stadium, Buras",
       "parish": "Plaquemines Parish",
       "notes": "Our first ever game as 3DeepLAMedia"
+    },
+    {
+      "id": "St. Martins vs Haynes",
+      "date": "August 28, 2026",
+      "round": "Regular Season",
+      "matchup": "St. Martins vs Haynes",
+      "score": "St. Martins 14 - 7 Haynes",
+      "stadium": "Tony Porter Field",
+      "parish": "Jefferson Parish",
+      "notes": "Jamboree Match-up"
     }
   ]
 }
