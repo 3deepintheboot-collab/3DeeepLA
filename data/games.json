@@ -99,6 +99,16 @@
       "stadium": "Memorial Stadium, Baton Rouge",
       "parish": "East Baton Rouge",
       "notes": "Madison Prep dominated this quarterfinal game."
+    },
+    {
+      "id": "Brother Martin vs Karr",
+      "date": "October 2, 2026",
+      "round": "Regular Season",
+      "matchup": "Brother Martin vs Edna Karr",
+      "score": "Edna Karr 25 - Brother Martin 21",
+      "stadium": "Strawberry Stadium, Hammond",
+      "parish": "Tangipahoa Parish",
+      "notes": "Sideline Coverage / No 3Deep Broadcast"
     }
   ]
 }
