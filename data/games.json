@@ -1,6 +1,16 @@
 {
   "games": [
     {
+      "id": "South Plaquemines vs North Iberville",
+      "date": "November 28, 2025",
+      "round": "Playoffs",
+      "matchup": "South Plaquemines vs North Iberville",
+      "score": "South Plaquemines 27-12 North Iberville",
+      "stadium": "South Plaquemines Stadium, Buras",
+      "parish": "Plaquemines Parish",
+      "notes": "Our first ever game as 3DeepLAMedia"
+    },
+    {
       "id": "St. Martins vs Haynes",
       "date": "August 28, 2026",
       "round": "Regular Season",
@@ -79,16 +89,6 @@
       "stadium": "L.V. Mcginty Stadium, Slidell",
       "parish": "St. Tammany Parish",
       "notes": "High Scoring Matchup coming down to a bothced PAT 2-pt conversion, record viewership"
-    },
-    {
-      "id": "South Plaquemines vs North Iberville",
-      "date": "November 28, 2025",
-      "round": "Playoffs",
-      "matchup": "South Plaquemines vs North Iberville",
-      "score": "South Plaquemines 27-12 North Iberville",
-      "stadium": "South Plaquemines Stadium, Buras",
-      "parish": "Plaquemines Parish",
-      "notes": "Our first ever game as 3DeepLAMedia"
     },
     {
       "id": "Prairieville vs Northshore",
