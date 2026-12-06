@@ -69,6 +69,16 @@
       "stadium": "Spartan Stadium, Slidell",
       "parish": "St. Tammany Parish",
       "notes": "Windy, Ruckus Environment, Close Game"
+    },
+    {
+      "id": "Haynesville vs Kentwood",
+      "matchup": "Haynesville vs Kentwood",
+      "round": "Regular Season",
+      "date": "Nov 6, 2026",
+      "score": "Kentwood 28 - Haynesville 3",
+      "stadium": "Kentwood Stadium, Kentwood",
+      "parish": "Tangipahoa",
+      "notes": "Dominant performance by the Roos in an Historic Regular Season Match up"
     }
   ]
 }
