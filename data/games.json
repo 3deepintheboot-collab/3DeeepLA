@@ -19,6 +19,16 @@
       "stadium": "Tony Porter Field",
       "parish": "Jefferson Parish",
       "notes": "Jamboree Match-up"
+    },
+    {
+      "id": "Northshore vs Lutcher",
+      "date": "September 4, 2026",
+      "round": "Regular Season",
+      "matchup": "Northshore vs Lutcher",
+      "score": "Northshore 47 - Lutcher 35",
+      "stadium": "Bulldog Stadium (The Dog Yard), Lutcher",
+      "parish": "St. James",
+      "notes": "First Regular Season Game of 2026-2027 Season"
     }
   ]
 }
