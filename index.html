@@ -490,7 +490,7 @@
                   </div>
                   <span class="text-gold-500 font-bold">&nearr;</span>
                 </a>
-                <a href="https://www.sportsline.com" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-2xl bg-pure hover:bg-elevated border border-stroke hover:border-gold-500 flex items-center justify-between transition">
+                <a href="https://louisianasportsline.proboards.com/" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-2xl bg-pure hover:bg-elevated border border-stroke hover:border-gold-500 flex items-center justify-between transition">
                   <div>
                     <div class="font-display italic font-black text-lg uppercase text-white">SportsLine</div>
                     <div class="font-mono text-[11px] text-gold-500">3deepintheboot</div>
@@ -507,13 +507,6 @@
                 <a href="https://www.instagram.com/3deeplamedia" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-2xl bg-pure hover:bg-elevated border border-stroke hover:border-gold-500 flex items-center justify-between transition">
                   <div>
                     <div class="font-display italic font-black text-lg uppercase text-white">Instagram</div>
-                    <div class="font-mono text-[11px] text-gold-500">@3deeplamedia</div>
-                  </div>
-                  <span class="text-gold-500 font-bold">&nearr;</span>
-                </a>
-                <a href="https://www.tiktok.com/@3deeplamedia" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-2xl bg-pure hover:bg-elevated border border-stroke hover:border-gold-500 flex items-center justify-between transition">
-                  <div>
-                    <div class="font-display italic font-black text-lg uppercase text-white">TikTok</div>
                     <div class="font-mono text-[11px] text-gold-500">@3deeplamedia</div>
                   </div>
                   <span class="text-gold-500 font-bold">&nearr;</span>
@@ -730,7 +723,7 @@
           <span class="text-neutral-700">&bull;</span>
           <a href="https://www.nfhsnetwork.com/associations/3deeplamedia" target="_blank" rel="noopener noreferrer" class="text-neutral-300 hover:text-gold-500 transition">NFHS Network &nearr;</a>
           <span class="text-neutral-700">&bull;</span>
-          <a href="https://www.sportsline.com" target="_blank" rel="noopener noreferrer" class="text-neutral-300 hover:text-gold-500 transition">SportsLine &nearr;</a>
+          <a href="https://louisianasportsline.proboards.com/" target="_blank" rel="noopener noreferrer" class="text-neutral-300 hover:text-gold-500 transition">SportsLine &nearr;</a>
           <span class="text-neutral-700">&bull;</span>
           <button type="button" onclick="switchTab('about')" class="text-neutral-300 hover:text-gold-500 transition">About &amp; Contact</button>
           <span class="text-neutral-700">&bull;</span>
@@ -742,10 +735,9 @@
         <div class="flex flex-wrap gap-2 text-xs font-display italic font-extrabold uppercase">
           <a href="https://www.youtube.com/@3deeplamedia" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-card hover:bg-gold-500 hover:text-pure border border-stroke text-white transition">YouTube</a>
           <a href="https://www.nfhsnetwork.com/associations/3deeplamedia" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-card hover:bg-gold-500 hover:text-pure border border-stroke text-white transition">NFHS</a>
-          <a href="https://www.sportsline.com" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-card hover:bg-gold-500 hover:text-pure border border-stroke text-white transition">SportsLine</a>
+          <a href="https://louisianasportsline.proboards.com/" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-card hover:bg-gold-500 hover:text-pure border border-stroke text-white transition">SportsLine</a>
           <a href="https://x.com/3deeplamedia" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-card hover:bg-gold-500 hover:text-pure border border-stroke text-white transition">X</a>
           <a href="https://www.instagram.com/3deeplamedia" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-card hover:bg-gold-500 hover:text-pure border border-stroke text-white transition">Instagram</a>
-          <a href="https://www.tiktok.com/@3deeplamedia" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-card hover:bg-gold-500 hover:text-pure border border-stroke text-white transition">TikTok</a>
         </div>
       </div>
 
@@ -759,11 +751,16 @@
   <!-- FULL ARTICLE READER MODAL -->
   <div id="article-reader-modal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-card border gold-border rounded-3xl max-w-3xl w-full p-6 sm:p-8 shadow-2xl max-h-[90vh] overflow-y-auto">
-      <div class="flex items-center justify-between pb-4 mb-5 border-b border-stroke">
+      <div class="flex items-center justify-between gap-3 pb-4 mb-5 border-b border-stroke">
         <span id="reader-category" class="px-3 py-1 rounded-lg bg-elevated border gold-border text-gold-500 font-display italic font-extrabold uppercase text-xs">ARTICLE</span>
-        <button type="button" onclick="closeModal('article-reader-modal')" class="p-2 rounded-xl bg-elevated text-neutral-300 hover:text-white">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
-        </button>
+        <div class="flex items-center gap-2">
+          <button id="reader-share-btn" type="button" class="px-3.5 py-1.5 rounded-xl bg-elevated hover:bg-gold-500 text-gold-500 hover:text-pure border gold-border font-display italic font-black uppercase text-xs tracking-wider transition">
+            Share Article &nearr;
+          </button>
+          <button type="button" onclick="closeArticleReader()" class="p-2 rounded-xl bg-elevated text-neutral-300 hover:text-white">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
       </div>
       <h2 id="reader-title" class="font-display italic font-black text-3xl sm:text-5xl uppercase text-white leading-tight mb-3"></h2>
       <div id="reader-byline" class="font-mono text-xs text-gold-500 mb-6 pb-4 border-b border-stroke"></div>
@@ -860,6 +857,56 @@
       return null;
     }
 
+    const DEFAULT_PAGE_TITLE = '3DEEPLA MEDIA — Three Deep in the Boot (@3deeplamedia)';
+
+    function slugifyArticleTitle(title) {
+      return (title || '')
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-+|-+$/g, '');
+    }
+
+    function getArticleShareUrl(art) {
+      const slug = slugifyArticleTitle(art.title) || art.id;
+      return `${window.location.origin}${window.location.pathname}#article/${encodeURIComponent(slug)}`;
+    }
+
+    async function shareArticle(id) {
+      const art = loadedArticles.find(a => a.id === id);
+      if (!art) return;
+      const shareUrl = getArticleShareUrl(art);
+      const sharePayload = `${art.title} — 3DeepLAMedia\n${shareUrl}`;
+
+      if (navigator.share) {
+        try {
+          await navigator.share({
+            title: `${art.title} — 3DeepLAMedia`,
+            text: art.title,
+            url: shareUrl
+          });
+          return;
+        } catch (e) {}
+      }
+
+      copyText(sharePayload, 'Copied article title & link to clipboard!');
+    }
+
+    function openArticleFromHash() {
+      const rawHash = decodeURIComponent(window.location.hash || '');
+      if (!rawHash.startsWith('#article/')) return false;
+      const target = rawHash.replace('#article/', '').toLowerCase();
+      const match = loadedArticles.find(a =>
+        slugifyArticleTitle(a.title) === target ||
+        (a.id && a.id.toLowerCase() === target)
+      );
+      if (match) {
+        switchTab('articles');
+        openArticleReader(match.id);
+        return true;
+      }
+      return false;
+    }
+
     async function initAllCMSData() {
       const [articlesJson, gamesJson, historyJson] = await Promise.all([
         loadCMSJson('./data/articles.json', 'articles'),
@@ -874,6 +921,7 @@
       renderArticles();
       renderGamesAttended();
       renderHistoryVault();
+      openArticleFromHash();
     }
 
     let activeArticleCategory = 'All Stories';
@@ -928,9 +976,12 @@
             </p>
             <div class="font-mono text-xs text-neutral-400">By <span class="text-white font-semibold">${lead.author || '3DeepLAMedia'}</span></div>
           </div>
-          <div class="shrink-0">
+          <div class="flex flex-col sm:flex-row lg:flex-col gap-2.5 shrink-0">
             <button type="button" onclick="openArticleReader('${lead.id}')" class="w-full lg:w-auto px-6 py-3.5 rounded-xl bg-gold-500 hover:bg-gold-400 text-pure font-display italic font-black uppercase tracking-wider text-sm transition">
               Read Lead Story &rarr;
+            </button>
+            <button type="button" onclick="shareArticle('${lead.id}')" class="w-full lg:w-auto px-6 py-2.5 rounded-xl bg-elevated hover:bg-neutral-800 border gold-border text-gold-500 font-display italic font-extrabold uppercase tracking-wider text-xs transition">
+              Share Story &nearr;
             </button>
           </div>
         </article>
@@ -953,10 +1004,15 @@
             </p>
           </div>
           <div class="pt-4 border-t border-stroke flex items-center justify-between gap-2">
-            <span class="font-mono text-xs text-neutral-400">By ${art.author || '3DeepLAMedia'}</span>
-            <button type="button" onclick="openArticleReader('${art.id}')" class="text-gold-500 hover:text-gold-300 font-display italic font-black uppercase text-sm tracking-wider">
-              Read Story &rarr;
-            </button>
+            <span class="font-mono text-xs text-neutral-400 truncate">By ${art.author || '3DeepLAMedia'}</span>
+            <div class="flex items-center gap-3 shrink-0">
+              <button type="button" onclick="shareArticle('${art.id}')" class="text-neutral-400 hover:text-gold-500 font-display italic font-extrabold uppercase text-xs tracking-wider transition">
+                Share
+              </button>
+              <button type="button" onclick="openArticleReader('${art.id}')" class="text-gold-500 hover:text-gold-300 font-display italic font-black uppercase text-sm tracking-wider">
+                Read &rarr;
+              </button>
+            </div>
           </div>
         </article>
       `).join('');
@@ -982,8 +1038,30 @@
       document.getElementById('reader-title').textContent = art.title;
       document.getElementById('reader-byline').textContent = `By ${art.author || '3DeepLAMedia'} • ${art.date || ''} • ${art.readTime || '5 min read'}`;
       document.getElementById('reader-body').textContent = art.body || '';
+      document.getElementById('reader-share-btn').onclick = () => shareArticle(art.id);
       document.getElementById('article-reader-modal').classList.remove('hidden');
+
+      document.title = `${art.title} — 3DeepLAMedia`;
+      const slug = slugifyArticleTitle(art.title) || art.id;
+      try {
+        history.replaceState(null, '', `#article/${encodeURIComponent(slug)}`);
+      } catch (e) {}
     }
+
+    function closeArticleReader() {
+      closeModal('article-reader-modal');
+      document.title = DEFAULT_PAGE_TITLE;
+      try {
+        history.replaceState(null, '', '#articles');
+      } catch (e) {}
+    }
+
+    window.addEventListener('hashchange', () => {
+      if (!openArticleFromHash()) {
+        const hashTab = (window.location.hash || '').replace('#', '').toLowerCase();
+        if (validTabs.includes(hashTab)) switchTab(hashTab);
+      }
+    });
 
     let activeGameRound = 'ALL';
 
@@ -1331,8 +1409,18 @@
     initAllCMSData();
     renderXWireFallback();
 
-    const initialHash = (window.location.hash || '').replace('#', '').toLowerCase();
-    if (validTabs.includes(initialHash)) {
+    const rawInitialHash = window.location.hash || '';
+    const initialHash = rawInitialHash.replace('#', '').toLowerCase();
+    if (rawInitialHash.startsWith('#article/')) {
+      document.querySelectorAll('.tab-view').forEach(sec => sec.classList.add('hidden'));
+      document.getElementById('view-articles').classList.remove('hidden');
+      document.querySelectorAll('.nav-tab').forEach(btn => {
+        if (btn.dataset.tab === 'articles') {
+          btn.classList.add('bg-gold-500', 'text-pure');
+          btn.classList.remove('text-neutral-300', 'hover:text-white', 'bg-card');
+        }
+      });
+    } else if (validTabs.includes(initialHash)) {
       switchTab(initialHash);
     } else {
       switchTab('articles');
