@@ -4,6 +4,22 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>3DEEPLA MEDIA — Three Deep in the Boot (@3deeplamedia)</title>
+  <meta name="description" content="Independent Louisiana high school sports coverage, live broadcasts, editorial stories, game logs, and prep history archives from 3DeepLAMedia." />
+
+  <!-- Open Graph / Facebook / LinkedIn -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.3deeplamedia.org/" />
+  <meta property="og:title" content="3DEEPLA MEDIA — Three Deep in the Boot (@3deeplamedia)" />
+  <meta property="og:description" content="Independent Louisiana high school sports coverage, live broadcasts, editorial stories, game logs, and prep history archives." />
+  <meta property="og:image" content="https://www.3deeplamedia.org/3deeplamediamainlogo.jpg" />
+  <meta property="og:image:alt" content="3DeepLAMedia Logo" />
+
+  <!-- X / Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@3deeplamedia" />
+  <meta name="twitter:title" content="3DEEPLA MEDIA — Three Deep in the Boot (@3deeplamedia)" />
+  <meta name="twitter:description" content="Independent Louisiana high school sports coverage, live broadcasts, editorial stories, game logs, and prep history archives." />
+  <meta name="twitter:image" content="https://www.3deeplamedia.org/3deeplamediamainlogo.jpg" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -764,6 +780,9 @@
       </div>
       <h2 id="reader-title" class="font-display italic font-black text-3xl sm:text-5xl uppercase text-white leading-tight mb-3"></h2>
       <div id="reader-byline" class="font-mono text-xs text-gold-500 mb-6 pb-4 border-b border-stroke"></div>
+      <div id="reader-image-wrap" class="hidden mb-6 rounded-2xl overflow-hidden border gold-border bg-pure">
+        <img id="reader-image" src="" alt="" class="w-full max-h-[420px] object-cover" />
+      </div>
       <div id="reader-body" class="text-neutral-200 text-sm sm:text-base leading-relaxed space-y-4 whitespace-pre-line"></div>
     </div>
   </div>
@@ -868,7 +887,7 @@
 
     function getArticleShareUrl(art) {
       const slug = slugifyArticleTitle(art.title) || art.id;
-      return `${window.location.origin}${window.location.pathname}#article/${encodeURIComponent(slug)}`;
+      return `${window.location.origin}${window.location.pathname}?article=${encodeURIComponent(slug)}`;
     }
 
     async function shareArticle(id) {
@@ -891,10 +910,20 @@
       copyText(sharePayload, 'Copied article title & link to clipboard!');
     }
 
-    function openArticleFromHash() {
+    function getRequestedArticleSlug() {
+      const params = new URLSearchParams(window.location.search || '');
+      const queryArticle = params.get('article');
+      if (queryArticle) return queryArticle.trim().toLowerCase();
       const rawHash = decodeURIComponent(window.location.hash || '');
-      if (!rawHash.startsWith('#article/')) return false;
-      const target = rawHash.replace('#article/', '').toLowerCase();
+      if (rawHash.startsWith('#article/')) {
+        return rawHash.replace('#article/', '').trim().toLowerCase();
+      }
+      return '';
+    }
+
+    function openArticleFromUrl() {
+      const target = getRequestedArticleSlug();
+      if (!target) return false;
       const match = loadedArticles.find(a =>
         slugifyArticleTitle(a.title) === target ||
         (a.id && a.id.toLowerCase() === target)
@@ -921,7 +950,7 @@
       renderArticles();
       renderGamesAttended();
       renderHistoryVault();
-      openArticleFromHash();
+      openArticleFromUrl();
     }
 
     let activeArticleCategory = 'All Stories';
@@ -960,9 +989,14 @@
       const lead = filtered.find(a => a.featured) || filtered[0];
       const rest = filtered.filter(a => a !== lead);
 
+      const leadImgHtml = lead.image
+        ? `<div class="lg:w-80 xl:w-96 shrink-0 rounded-2xl overflow-hidden border border-stroke bg-pure"><img src="${lead.image}" alt="${lead.title}" class="w-full h-52 lg:h-60 object-cover" /></div>`
+        : '';
+
       featuredSlot.innerHTML = `
         <article class="bg-card border gold-border rounded-3xl p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6 hover:border-gold-500 transition">
-          <div class="space-y-3 max-w-3xl">
+          ${leadImgHtml}
+          <div class="space-y-3 flex-1 max-w-3xl">
             <div class="flex flex-wrap items-center gap-2.5">
               <span class="px-3 py-1 rounded-lg bg-gold-500 text-pure font-display italic font-black uppercase text-xs tracking-wider">FEATURED LEAD</span>
               <span class="px-3 py-1 rounded-lg bg-elevated border border-stroke text-gold-500 font-display italic font-extrabold uppercase text-xs tracking-wider">${lead.category || 'Story'}</span>
@@ -990,6 +1024,7 @@
       grid.innerHTML = rest.map(art => `
         <article class="bg-card border border-stroke hover:border-gold-500 rounded-3xl p-6 flex flex-col justify-between transition group">
           <div>
+            ${art.image ? `<div class="mb-4 rounded-2xl overflow-hidden border border-stroke bg-pure"><img src="${art.image}" alt="${art.title}" class="w-full h-44 object-cover group-hover:scale-[1.02] transition duration-300" /></div>` : ''}
             <div class="flex items-center justify-between gap-2 mb-4">
               <span class="px-3 py-1 rounded-lg bg-elevated border gold-border text-gold-500 font-display italic font-extrabold uppercase text-xs tracking-wider">
                 ${art.category || 'Story'}
@@ -1037,6 +1072,16 @@
       document.getElementById('reader-category').textContent = art.category || 'Article';
       document.getElementById('reader-title').textContent = art.title;
       document.getElementById('reader-byline').textContent = `By ${art.author || '3DeepLAMedia'} • ${art.date || ''} • ${art.readTime || '5 min read'}`;
+      const imgWrap = document.getElementById('reader-image-wrap');
+      const imgEl = document.getElementById('reader-image');
+      if (art.image) {
+        imgEl.src = art.image;
+        imgEl.alt = art.title || 'Article Cover';
+        imgWrap.classList.remove('hidden');
+      } else {
+        imgEl.src = '';
+        imgWrap.classList.add('hidden');
+      }
       document.getElementById('reader-body').textContent = art.body || '';
       document.getElementById('reader-share-btn').onclick = () => shareArticle(art.id);
       document.getElementById('article-reader-modal').classList.remove('hidden');
@@ -1044,7 +1089,7 @@
       document.title = `${art.title} — 3DeepLAMedia`;
       const slug = slugifyArticleTitle(art.title) || art.id;
       try {
-        history.replaceState(null, '', `#article/${encodeURIComponent(slug)}`);
+        history.replaceState(null, '', `${window.location.pathname}?article=${encodeURIComponent(slug)}`);
       } catch (e) {}
     }
 
@@ -1052,12 +1097,12 @@
       closeModal('article-reader-modal');
       document.title = DEFAULT_PAGE_TITLE;
       try {
-        history.replaceState(null, '', '#articles');
+        history.replaceState(null, '', `${window.location.pathname}#articles`);
       } catch (e) {}
     }
 
     window.addEventListener('hashchange', () => {
-      if (!openArticleFromHash()) {
+      if (!openArticleFromUrl()) {
         const hashTab = (window.location.hash || '').replace('#', '').toLowerCase();
         if (validTabs.includes(hashTab)) switchTab(hashTab);
       }
@@ -1409,9 +1454,9 @@
     initAllCMSData();
     renderXWireFallback();
 
-    const rawInitialHash = window.location.hash || '';
-    const initialHash = rawInitialHash.replace('#', '').toLowerCase();
-    if (rawInitialHash.startsWith('#article/')) {
+    const initialSlug = getRequestedArticleSlug();
+    const initialHash = (window.location.hash || '').replace('#', '').toLowerCase();
+    if (initialSlug) {
       document.querySelectorAll('.tab-view').forEach(sec => sec.classList.add('hidden'));
       document.getElementById('view-articles').classList.remove('hidden');
       document.querySelectorAll('.nav-tab').forEach(btn => {
