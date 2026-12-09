@@ -30,6 +30,7 @@ collections:
               - { label: "Featured Lead", name: "featured", widget: "boolean", default: false }
               - { label: "Summary", name: "summary", widget: "text" }
               - { label: "Full Body", name: "body", widget: "text" }
+              - { label: "Featured Image", name: "image", widget: "image", required: false }
 
       - name: "games"
         label: "Games Attended Log"
