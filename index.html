@@ -20,6 +20,9 @@
   <meta name="twitter:title" content="3DEEPLA MEDIA — Three Deep in the Boot (@3deeplamedia)" />
   <meta name="twitter:description" content="Independent Louisiana high school sports coverage, live broadcasts, editorial stories, game logs, and prep history archives." />
   <meta name="twitter:image" content="https://www.3deeplamedia.org/3deeplamediamainlogo.jpg" />
+  <link rel="icon" type="image/jpeg" href="./3deeplamediamainlogo.jpg" />
+  <link rel="shortcut icon" type="image/jpeg" href="./3deeplamediamainlogo.jpg" />
+  <link rel="apple-touch-icon" href="./3deeplamediamainlogo.jpg" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -557,9 +560,11 @@
               </p>
             </div>
 
-            <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="netlify-contact-form" class="space-y-4">
-              <input type="hidden" name="form-name" value="contact" />
-              <p class="hidden"><label>Don&rsquo;t fill this out: <input name="bot-field" /></label></p>
+            <form action="https://api.web3forms.com/submit" method="POST" id="web3forms-contact-form" class="space-y-4">
+              <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+              <input type="hidden" name="subject" value="New 3DeepLAMedia Website Inquiry" />
+              <input type="hidden" name="from_name" value="3DeepLAMedia Website" />
+              <input type="checkbox" name="botcheck" class="hidden" style="display: none;" />
 
               <div class="grid sm:grid-cols-2 gap-4">
                 <div>
@@ -682,9 +687,11 @@
           </div>
 
           <div class="lg:col-span-6">
-            <form name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="netlify-newsletter-form" class="space-y-3.5">
-              <input type="hidden" name="form-name" value="newsletter" />
-              <p class="hidden"><label>Don&rsquo;t fill this out: <input name="bot-field" /></label></p>
+            <form action="https://api.web3forms.com/submit" method="POST" id="web3forms-newsletter-form" class="space-y-3.5">
+              <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+              <input type="hidden" name="subject" value="New Three Deep Weekly Newsletter Subscriber" />
+              <input type="hidden" name="from_name" value="3DeepLAMedia Newsletter" />
+              <input type="checkbox" name="botcheck" class="hidden" style="display: none;" />
 
               <div>
                 <label for="nl-email-input" class="block text-xs font-bold uppercase tracking-wider text-neutral-300 mb-1">Email Address *</label>
@@ -1344,44 +1351,58 @@
       `).join('');
     }
 
-    document.getElementById('netlify-contact-form').addEventListener('submit', async (e) => {
+    document.getElementById('web3forms-contact-form').addEventListener('submit', async (e) => {
       e.preventDefault();
       const form = e.target;
       const formData = new FormData(form);
       const statusBox = document.getElementById('contact-form-status');
 
       try {
-        await fetch('/', {
+        const res = await fetch('https://api.web3forms.com/submit', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-          body: new URLSearchParams(formData).toString()
+          body: formData
         });
-      } catch (err) {}
-
-      statusBox.textContent = `Message sent to 3DeepLAMedia! Thank you, ${formData.get('name')} — our crew will follow up regarding your ${formData.get('inquiry_type')}.`;
-      statusBox.classList.remove('hidden');
-      form.reset();
-      showToast('Inquiry submitted to 3DeepLAMedia!');
+        const data = await res.json();
+        if (data.success) {
+          statusBox.textContent = `Message sent to 3DeepLAMedia! Thank you, ${formData.get('name')} — our crew will follow up regarding your ${formData.get('inquiry_type')}.`;
+          statusBox.classList.remove('hidden');
+          form.reset();
+          showToast('Inquiry sent to 3deepintheboot@gmail.com!');
+        } else {
+          statusBox.textContent = 'There was an issue sending your message. Please email crew@3deeplamedia.org directly.';
+          statusBox.classList.remove('hidden');
+        }
+      } catch (err) {
+        statusBox.textContent = 'Network error. Please email crew@3deeplamedia.org directly.';
+        statusBox.classList.remove('hidden');
+      }
     });
 
-    document.getElementById('netlify-newsletter-form').addEventListener('submit', async (e) => {
+    document.getElementById('web3forms-newsletter-form').addEventListener('submit', async (e) => {
       e.preventDefault();
       const form = e.target;
       const formData = new FormData(form);
       const statusBox = document.getElementById('nl-status-box');
 
       try {
-        await fetch('/', {
+        const res = await fetch('https://api.web3forms.com/submit', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-          body: new URLSearchParams(formData).toString()
+          body: formData
         });
-      } catch (err) {}
-
-      statusBox.textContent = `You're subscribed to Three Deep Weekly (${formData.get('email')})!`;
-      statusBox.classList.remove('hidden');
-      form.reset();
-      showToast('Subscribed to Three Deep Weekly!');
+        const data = await res.json();
+        if (data.success) {
+          statusBox.textContent = `You're subscribed to Three Deep Weekly (${formData.get('email')})!`;
+          statusBox.classList.remove('hidden');
+          form.reset();
+          showToast('Subscribed to Three Deep Weekly!');
+        } else {
+          statusBox.textContent = 'Subscription failed — please try again in a moment.';
+          statusBox.classList.remove('hidden');
+        }
+      } catch (err) {
+        statusBox.textContent = 'Network error — please try again in a moment.';
+        statusBox.classList.remove('hidden');
+      }
     });
 
     let donationAmount = 25;
