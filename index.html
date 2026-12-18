@@ -1092,6 +1092,15 @@
         imgEl.src = '';
         imgWrap.classList.add('hidden');
       }
+      const sheetWrap = document.getElementById('reader-sheet-wrap');
+      const sheetEl = document.getElementById('reader-sheet');
+      if (art.sheetUrl) {
+        sheetEl.src = art.sheetUrl;
+        sheetWrap.classList.remove('hidden');
+      } else {
+        sheetEl.src = '';
+        sheetWrap.classList.add('hidden');
+      }
       document.getElementById('reader-body').textContent = art.body || '';
       document.getElementById('reader-share-btn').onclick = () => shareArticle(art.id);
       document.getElementById('article-reader-modal').classList.remove('hidden');
