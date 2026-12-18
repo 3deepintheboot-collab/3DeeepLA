@@ -1101,7 +1101,12 @@
         sheetEl.src = '';
         sheetWrap.classList.add('hidden');
       }
-      document.getElementById('reader-body').textContent = art.body || '';
+      const safeBody = (art.body || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/\*\*(.+?)\*\*/g, '<strong class="text-white font-bold">$1</strong>');
+      document.getElementById('reader-body').innerHTML = safeBody;
       document.getElementById('reader-share-btn').onclick = () => shareArticle(art.id);
       document.getElementById('article-reader-modal').classList.remove('hidden');
 
